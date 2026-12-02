@@ -61,6 +61,7 @@ const Nav = () => {
                 )}
             </div>
 
+            <NavLink to="/projects" className={navLinkClass}>Projects</NavLink>
             <NavLink to="/about" className={navLinkClass}>About</NavLink>
             <NavLink to="/contact" className={navLinkClass}>Contact</NavLink>
         </nav>

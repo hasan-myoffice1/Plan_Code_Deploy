@@ -37,6 +37,10 @@ export const theCompanyLinks = [
         path: "/about"
     },
     {
+        label: "Projects",
+        path: "/projects"
+    },
+    {
         label: "Contact Us",
         path: "/contact"
     },
