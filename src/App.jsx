@@ -7,6 +7,7 @@ import WebDevelopment from './pages/WebDevelopment';
 import UIUXDesign from './pages/UIUXDesign';
 import ContentWriting from './pages/ContentWriting';
 import SEO from './pages/SEO';
+import Projects from './pages/Projects';
 
 function App() {
  
@@ -21,6 +22,7 @@ function App() {
          <Route path='/services/ui-ux-design' element={<UIUXDesign/>}/>
          <Route path='/services/content-writing' element={<ContentWriting/>}/>
          <Route path='/services/seo' element={<SEO/>}/>
+         <Route path='/projects' element={<Projects/>}/>
          <Route path='/contact' element={<Contact/>}/>
       </Routes>
     </>
