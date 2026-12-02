@@ -66,6 +66,7 @@ const SideBar = ({ isOpen, onClose }) => {
                         )}
                     </div>
 
+                    <NavLink to='/projects' onClick={onClose} className={navLinkClass}>Projects</NavLink>
                     <NavLink to='/about' onClick={onClose} className={navLinkClass}>About</NavLink>
                     <NavLink to='/contact' onClick={onClose} className={navLinkClass}>Contact</NavLink>
                 </nav>
