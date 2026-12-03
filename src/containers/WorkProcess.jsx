@@ -1,6 +1,7 @@
 
+import { useRef } from 'react';
 import SectionTitle from './../components/SectionTitle';
-import { motion } from 'motion/react';
+import { motion, useScroll } from 'motion/react';
 
 const processSteps = [
     {
@@ -35,12 +36,17 @@ const processSteps = [
 
 const WorkProcess = () => {
 
+    const processRef = useRef(null);
+    const { scrollYProgress } = useScroll({
+        target: processRef,
+        offset: ['start 75%', 'end 25%'],
+    });
     
-const WorkingProcess = {
-    subtitle : "work flow",
-    title : "Our Working Process",
-    extraClass : "max-w-170 mx-auto",
-}
+    const WorkingProcess = {
+        subtitle : "work flow",
+        title : "Our Working Process",
+        extraClass : "max-w-170 mx-auto",
+    }
 
     return (
         <section className='bg-light-section dark:bg-gray-section'>
@@ -51,7 +57,7 @@ const WorkingProcess = {
                     initial={{opacity:0, y:100 }} transition={{duration:1, delay:0.3}} whileInView={{opacity:1, y:0}}
                     >A structured development process that ensures every project is delivered on time, within budget, and to the highest quality standards.</motion.p>
                  </div>
-                 <div className='grid grid-cols-1 gap-10 md:grid-cols-2 md:gap-20 ps-5 relative mt-20'>
+                 <div ref={processRef} className='grid grid-cols-1 gap-10 md:grid-cols-2 md:gap-20 ps-5 relative mt-20'>
                     {processSteps.map((step) => (
                         <div key={step.number} className={step.className}>
                             <span className='text-4xl md:text-6xl font-extrabold '>{step.number}</span>
@@ -64,6 +70,9 @@ const WorkingProcess = {
                         </div>
                     ))}
                     <div className='absolute w-1 h-full md:h-190 bg-gray-200 top-0 md:right-[50%] rounded-2xl'></div>
+                    <motion.div 
+                    style={{scaleY: scrollYProgress}}
+                    className='absolute w-1 h-full origin-top md:h-190 bg-primaryColor top-0 md:right-[50%] rounded-2xl'></motion.div>
                  </div>
             </div>
         </section>

@@ -2,6 +2,8 @@ import React from 'react';
 import SectionTitle from './../components/SectionTitle';
 import Button from './../components/Button';
 import { motion } from 'motion/react';
+import project_1_img from '/src/assets/project_1.png'
+import project_2_img from '/src/assets/project_2.png'
 
 const Portfolio = () => {
 
@@ -11,9 +13,6 @@ const Portfolio = () => {
         extraClass: 'max-w-170',
     };
 
-     const project_1 = { text: "Preview", link: "https://saimunallbashar.netlify.app/", class: "bg-primaryColor mt-10 text-white hidden lg:block" };
-
-     const project_2 = { text: "Preview", link: "https://pestcontrolmax.com/", class: "bg-primaryColor mt-10 text-white hidden lg:block" };
      const allprojects = { text: "View our all Projects", link: "/projects", class: "border border-primaryColor  hover:bg-primaryColor mt-10 hover:text-white hidden lg:block mx-auto" };
 
     return (
@@ -22,7 +21,7 @@ const Portfolio = () => {
                 <SectionTitle data={faqSection} />
                 <div className='grid md:grid-cols-2 gap-20'>
                     <div className='rounded-2xl h-80 overflow-y-scroll overflow-x-hidden [scrollbar-width:none] [&::-webkit-scrollbar]:hidden border-2 border-primaryColor/60 shadow-xl hover:scale-105 transition-all duration-300 p-1'>
-                        <img src="/src/assets/project_1.png" className='rounded-2xl w-full' alt="project image" />
+                        <img src={project_1_img} className='rounded-2xl w-full' alt="project image" />
                     </div>
                     <div>
                         <motion.h3 
@@ -36,7 +35,7 @@ const Portfolio = () => {
                            responsive design, SEO optimization, fast performance, and an intuitive user experience
                            that helps generate more leads and strengthen the client's online presence.
                         </motion.p>
-                        <Button data={project_1}/>
+                        <a href="https://hasan-myoffice2.github.io/Tailwind-Pro-One/" className='bg-primaryColor mt-10 text-white hidden lg:block px-7 py-3 transition-all hover:translate-y-1 duration-300 rounded-full w-max' target='blank'>Preview</a>
                     </div>
                 </div>
                 <div className='grid md:grid-cols-2 gap-20 mt-20'>
@@ -47,12 +46,13 @@ const Portfolio = () => {
                         className="mt-4 leading-7">
                            Pest Control Max, A lead-focused pest control website that makes it easy to explore services, request a quote, and reach a local expert any time.
                         </motion.p>
-                        <Button data={project_2}/>
+                        <a href="https://pestcontrolmax.com/" className='bg-primaryColor mt-10 text-white hidden lg:block px-7 py-3 transition-all hover:translate-y-1 duration-300 rounded-full w-max' target='blank'>Preview</a>
                     </div>
                     <div className='rounded-2xl h-80 overflow-y-scroll overflow-x-hidden [scrollbar-width:none] [&::-webkit-scrollbar]:hidden border-2 border-primaryColor/60 shadow-xl hover:scale-105 transition-all duration-300 p-1'>
-                        <img src="/src/assets/project_2.png" className='rounded-2xl w-full' alt="project image" />
+                        <img src={project_2_img} className='rounded-2xl w-full' alt="project image" />
                     </div>
                 </div>
+                
                 <Button data={allprojects}/>
             </div>
         </section>
