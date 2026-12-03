@@ -84,7 +84,7 @@ const Hero = ({ data, btnData, descText, heroImg }) => {
 
             <a href="#top" className='fixed bottom-10 right-20' title='go to top'><Mouse className='size-9 text-gray-500' /></a>
 
-             <div className="none dark:fixed w-full right-20 inset-[-40%] rounded-full bg-[radial-gradient(circle,rgba(30,100,200,0.65)_0%,rgba(30,100,200,0.3)_30%,rgba(30,100,200,0.08)_55%,transparent_70%)] blur-2xl -z-1"></div>``
+             <div className="fixed w-full right-20 inset-[-40%] rounded-full bg-[radial-gradient(circle,rgba(30,100,200,0.65)_0%,rgba(30,100,200,0.3)_30%,rgba(30,100,200,0.08)_55%,transparent_70%)] blur-2xl -z-1"></div>
         </section>
     );
 };
