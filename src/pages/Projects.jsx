@@ -84,12 +84,13 @@ const Projects = () => (
     <>
         <Header />
         <main>
+           
             <section className='relative overflow-hidden bg-day dark:bg-night'>
                 <div
                     aria-hidden='true'
                     className='pointer-events-none absolute -right-36 -top-40 size-96 rounded-full bg-primaryColor/10 blur-3xl'
                 />
-                <div className='content-view relative grid items-end gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:gap-20'>
+                <div className='  content-view relative grid items-end gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:gap-20'>
                     <div>
                         
                         <SuperTitle subtitle='Thoughtful work. Tangible impact.' />

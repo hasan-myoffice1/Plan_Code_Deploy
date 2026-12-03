@@ -5,7 +5,7 @@ import { motion } from 'motion/react';
 const Button = ({ data = {} }) => {
     const text = data.text || 'Learn More';
     const link = data.link || '/';
-    const bclass = data.class || 'bg-primaryColor text-white';
+    const bclass = data.class || 'bg-primaryColor text-white hidden';
 
 
 
