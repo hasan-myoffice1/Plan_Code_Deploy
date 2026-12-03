@@ -2,19 +2,60 @@ import {
     ArrowDownRight,
     ArrowUpRight,
     Bug,
+    Camera,
+    Code2,
     HeartPulse,
     Map,
     Sparkles,
     UtensilsCrossed,
-    UserRound,
+    UserRound, ShoppingCart
 } from 'lucide-react';
 import { Link } from 'react-router';
 import Header from '../containers/Header';
 import Footer from '../containers/Footer';
 import CTA from '../containers/CTA';
 import SuperTitle from '../components/SuperTitle';
-
+import { motion } from 'motion/react';
 const projects = [
+    {
+        title: 'Objects of enduring purpose, beyond passing trends.',
+        category: 'ecommerce website',
+        description:
+            'Demo concept for a welcoming clinic website, with clear care information, provider profiles, and a simple appointment request journey.',
+        highlights: ['ecommerce website', 'Woocommerce', 'Shoping App'],
+        status: 'Demo project',
+        liveUrl: 'https://hasan-myoffice2.github.io/Tailwind-Pro-One/',
+        visualTitle: 'Considered Pieces, Thoughtfully Made',
+        visualNote: 'People-first · Accessible · Clear',
+        visual: 'from-teal-950 via-teal-800 to-cyan-500',
+        Icon: ShoppingCart,
+    },
+    {
+        title: 'Graeme Wallace Canvas Art',
+        category: 'Photography & E-commerce',
+        description:
+            'An online gallery and storefront for Scottish landscape and wildlife photography, featuring monochrome prints, framed options, and dedicated product pages.',
+        highlights: ['Panoramic landscapes', 'Wildlife portraits', 'Fine art prints'],
+        status: 'Live project',
+        liveUrl: 'https://gw4ca.com/',
+        visualTitle: 'Landscapes captured in monochrome',
+        visualNote: 'Fine art photography · Prints · Framed work',
+        visual: 'from-stone-950 via-slate-800 to-zinc-500',
+        Icon: Camera,
+    },
+    {
+        title: 'Artify Techspace',
+        category: 'Digital Agency',
+        description:
+            'A digital agency website showcasing AI, web and mobile development, automation, and marketing services alongside featured case studies.',
+        highlights: ['AI & engineering', 'Web and mobile apps', 'Digital marketing'],
+        status: 'Live project',
+        liveUrl: 'https://artifytechspace.com/',
+        visualTitle: 'Design faster. Launch smarter.',
+        visualNote: 'AI · Web · Mobile',
+        visual: 'from-indigo-950 via-violet-800 to-fuchsia-500',
+        Icon: Code2,
+    },
     {
         title: 'Pest Control Max',
         category: 'Home Services',
@@ -41,18 +82,7 @@ const projects = [
         visual: 'from-slate-950 via-blue-900 to-indigo-600',
         Icon: UserRound,
     },
-    {
-        title: 'CarePoint Medical',
-        category: 'Healthcare',
-        description:
-            'Demo concept for a welcoming clinic website, with clear care information, provider profiles, and a simple appointment request journey.',
-        highlights: ['Clinic information', 'Provider profiles', 'Appointment journey'],
-        status: 'Demo concept',
-        visualTitle: 'Care that feels closer',
-        visualNote: 'People-first · Accessible · Clear',
-        visual: 'from-teal-950 via-teal-800 to-cyan-500',
-        Icon: HeartPulse,
-    },
+    
     {
         title: 'Wanderly Travel',
         category: 'Travel',
@@ -83,25 +113,29 @@ const Projects = () => (
     <>
         <Header />
         <main>
+           
             <section className='relative overflow-hidden bg-day dark:bg-night'>
                 <div
                     aria-hidden='true'
                     className='pointer-events-none absolute -right-36 -top-40 size-96 rounded-full bg-primaryColor/10 blur-3xl'
                 />
-                <div className='content-view relative grid items-end gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:gap-20'>
+                <div className='  content-view relative grid items-end gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:gap-20'>
                     <div>
-                        <div className='mb-6 inline-flex items-center gap-2 rounded-full border border-gray-200 px-4 py-2 text-sm font-semibold dark:border-gray-700'>
-                            
-                            Thoughtful work. Tangible impact.
-                        </div>
-                        <h1 className='max-w-4xl text-title-h1 font-semibold leading-tight'>
+                        
+                        <SuperTitle subtitle='Thoughtful work. Tangible impact.' />
+                   
+                        <motion.h1 
+                        initial={{y:40, opacity:0}}
+                        transition={{ duration:1,delay:0.5}}
+                        whileInView={{y:0, opacity:1}}
+                        className='max-w-4xl text-title-h1 font-semibold leading-tight'>
                             Digital experiences built to help{' '}
                             <span className='text-primaryColor'>businesses grow.</span>
-                        </h1>
+                        </motion.h1>
                     </div>
                     <div className='max-w-xl lg:pb-2'>
                         <p className='leading-8'>
-                            Explore live websites alongside demo concepts across healthcare, travel, and hospitality.
+                            Explore live client websites alongside demo concepts across creative work, commerce, and digital services.
                         </p>
                         <a
                             href='#featured-projects'
@@ -131,7 +165,10 @@ const Projects = () => (
                             const ProjectIcon = project.Icon;
 
                             return (
-                                <article
+                                <motion.article
+                                    initial={{y:40, opacity:0}}
+                                    transition={{ duration:1,delay:0.5}}
+                                    whileInView={{y:0, opacity:1}}
                                     key={project.title}
                                     className='group overflow-hidden rounded-3xl border border-gray-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl dark:border-gray-700 dark:bg-night'
                                 >
@@ -206,7 +243,7 @@ const Projects = () => (
                                             </Link>
                                         )}
                                     </div>
-                                </article>
+                                </motion.article>
                             );
                         })}
                     </div>

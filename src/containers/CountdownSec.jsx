@@ -1,4 +1,5 @@
 import { Plus } from 'lucide-react';
+import CountUp from '../components/CountUp';
 
 const CountdownSec = () => {
     const statsData = [
@@ -26,7 +27,7 @@ const CountdownSec = () => {
                 {
                     statsData.map((item) => (
                         <div key={item.label} className="text-center max-w-60 text-gray-100">
-                            <span className='text-6xl md:text-7xl flex font-semibold justify-center'>{item.value}<Plus /></span>
+                            <span className='text-6xl md:text-7xl flex font-semibold justify-center'><CountUp value={item.value} /><Plus /></span>
                             <h3 className='md:text-xl mt-4'>{item.label}</h3>
                         </div>
                     ))

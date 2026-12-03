@@ -10,6 +10,7 @@ import CTA from '../containers/CTA';
 import FAQ from './../containers/FAQ';
 import Portfolio from './../containers/Portfolio';
 import SuperTitle from '../components/SuperTitle';
+import { motion } from 'motion/react';
 
 const title = {subtitle:"Our Services",text:'Professional web solutions designed for', highlight:'modern businesses', afterText:""}
 
@@ -113,16 +114,28 @@ const Services = () => {
                     servicesData.map((service, index)=> (
                         <div key={index} className="grid-cols-1">
                             <SuperTitle subtitle={service.category} />
-                            <h2 className='text-2xl mb-6 lg:leading-16 leading-normal font-semibold mt-3'>{service.title}</h2>
+                            <motion.h2
+                            initial={{y:40, opacity:0}}
+                            transition={{ duration:1}}
+                            whileInView={{y:0, opacity:1}}
+                            className='text-2xl mb-6 lg:leading-16 leading-normal font-semibold mt-3'>{service.title}</motion.h2>
                             <div className=''> {service.icon}</div>
-                            <p className='mt-10'>{service.description}</p>
+                            <motion.p
+                            initial={{y:40, opacity:0}}
+                            transition={{ duration:1,delay:0.5}}
+                            whileInView={{y:0, opacity:1}}
+                            className='mt-10'>{service.description}</motion.p>
 
                             <ul className='list-disc ps-6 mt-6'>
                                 {service.features.map((feature, featureIndex) => (
-                                <li key={featureIndex} className="flex items-center gap-2 mb-2">
+                                <motion.li 
+                                initial={{y:40, opacity:0}}
+                                transition={{ duration:1,delay:1}}
+                                whileInView={{y:0, opacity:1}}
+                                key={featureIndex} className="flex items-center gap-2 mb-2">
                                     <CircleCheck className='size-4' />
                                     <span>{feature}</span>
-                                </li>
+                                </motion.li>
                                 ))}
                             </ul>
                         <Button data={service.buttonInfo} />
