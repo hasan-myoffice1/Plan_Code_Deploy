@@ -6,6 +6,7 @@ import heroImg from '/homeHeroImg.png';
 import SectionTitle from '../components/SectionTitle';
 import { Plus } from 'lucide-react';
 import CTA from '../containers/CTA';
+import CountUp from '../components/CountUp';
 import FAQ from '../containers/FAQ';
 import Testimonials from '../containers/Testimonials';
 import OurServices from './../containers/OurServices';
@@ -86,18 +87,18 @@ const Home = () => {
                     </div>
                     <div className='flex flex-wrap justify-around pt-15 gap-10'>
                         <div className='text-center max-w-70'>
-                            <span className='text-7xl flex font-semibold justify-center'>37
+                            <span className='text-7xl flex font-semibold justify-center'><CountUp value="37" />
                                 <Plus className='text-primaryColor'/>
                             </span>
                                
                             <h3 className='text-xl mt-4'>Projects Successfully Delivered</h3>
                         </div>
                         <div className='text-center max-w-60 '>
-                            <span className='text-7xl flex font-semibold justify-center'>09<Plus className='text-primaryColor'/></span>
+                            <span className='text-7xl flex font-semibold justify-center'><CountUp value="09" /><Plus className='text-primaryColor'/></span>
                             <h3 className='text-xl mt-4'>Years of Industry Experience</h3>
                         </div>
                         <div className='text-center max-w-60'>
-                            <span className='text-7xl flex font-semibold justify-center'>12<Plus className='text-primaryColor'/></span>
+                            <span className='text-7xl flex font-semibold justify-center'><CountUp value="12" /><Plus className='text-primaryColor'/></span>
                             <h3 className='text-xl mt-4'>Businesses Worldwide Served</h3>
                         </div>
                     
