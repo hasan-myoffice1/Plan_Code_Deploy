@@ -10,6 +10,8 @@ import FAQ from '../containers/FAQ';
 import Testimonials from '../containers/Testimonials';
 import OurServices from './../containers/OurServices';
 import Portfolio from './../containers/Portfolio';
+import { motion } from 'motion/react';
+
 
 
 
@@ -76,11 +78,18 @@ const Home = () => {
                 <div className="content-view">
                     <div  className="max-w-230 m-auto text-center">
                         <SectionTitle data={aboutSection}/>
-                        <p>Your website is more than an online presence—it is your most valuable digital asset. At PlanCodeDeploy, we build custom websites, business platforms, and web applications that combine exceptional design with reliable technology. Every project is developed with performance, security, scalability, and long-term business growth in mind, helping companies establish a stronger digital presence and deliver better customer experiences.</p>
+                        <motion.p 
+                        initial={{opacity:0, y:100 }} transition={{duration:1}}
+                        whileInView={{opacity:1, y:0}}>
+                            Your website is more than an online presence—it is your most valuable digital asset. At PlanCodeDeploy, we build custom websites, business platforms, and web applications that combine exceptional design with reliable technology. Every project is developed with performance, security, scalability, and long-term business growth in mind, helping companies establish a stronger digital presence and deliver better customer experiences.
+                        </motion.p>
                     </div>
                     <div className='flex flex-wrap justify-around pt-15 gap-10'>
                         <div className='text-center max-w-70'>
-                            <span className='text-7xl flex font-semibold justify-center'>37<Plus className='text-primaryColor'/></span>
+                            <span className='text-7xl flex font-semibold justify-center'>37
+                                <Plus className='text-primaryColor'/>
+                            </span>
+                               
                             <h3 className='text-xl mt-4'>Projects Successfully Delivered</h3>
                         </div>
                         <div className='text-center max-w-60 '>
@@ -100,17 +109,22 @@ const Home = () => {
             <Testimonials/>
             <Portfolio/>
 
-            <section className='bg-light-section dark:bg-gray-section'>
+            <section>
                 <div className='content-view'>
                     <div className='mx-auto max-w-230 text-center'>
                         <SectionTitle data={whyChooseUsSection} />
-                        <p>
+                        <motion.p
+                         initial={{opacity:0, y:100 }} transition={{duration:1, delay:0.5}} whileInView={{opacity:1, y:0}}
+                        >
                             At PlanCodeDeploy, we don't just build websites—we create digital solutions that support your business goals. From strategy and design to development, SEO, and ongoing support, our team focuses on delivering measurable value at every stage.
-                        </p>
+                        </motion.p>
                     </div>
                     <div className='mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3'>
                         {reasonsToChooseUs.map((reason) => (
-                            <article
+                            <motion.article
+                                initial={{y:40, opacity:0}}
+                                transition={{ duration:1,delay:0.5}}
+                                whileInView={{y:0, opacity:1}}
                                 key={reason.number}
                                 className='rounded-xl border border-gray-200 bg-white p-6 dark:border-gray-700 dark:bg-gray-800 hover:scale-105 duration-300 transition-all'
                             >
@@ -119,7 +133,7 @@ const Home = () => {
                                 </span>
                                 <h3 className='mt-4 text-xl font-semibold'>{reason.title}</h3>
                                 <p className='mt-3 leading-relaxed'>{reason.description}</p>
-                            </article>
+                            </motion.article>
                         ))}
                     </div>
                 </div>
@@ -128,6 +142,7 @@ const Home = () => {
             <FAQ/>
             <CTA/>
             <Footer/>
+            <div className="none dark:fixed w-full right-20 inset-[-40%] rounded-full bg-[radial-gradient(circle,rgba(30,100,200,0.65)_0%,rgba(30,100,200,0.3)_30%,rgba(30,100,200,0.08)_55%,transparent_70%)] blur-2xl -z-1"></div>
         </>
     );
 };

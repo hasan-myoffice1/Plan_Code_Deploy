@@ -8,6 +8,7 @@ import CTA from './../containers/CTA';
 import WorkProcess from './../containers/WorkProcess';
 import Testimonials from './../containers/Testimonials';
 import SuperTitle from '../components/SuperTitle';
+import { motion } from 'motion/react';
 
 <img src="/src/assets//aboutpage.png" alt="" />
 
@@ -31,9 +32,11 @@ const About = () => {
                     </div>
                     <div className="mt-10 rounded-2xl border-l-2 border-primaryColor bg-white px-5 py-6 lg:-ml-45 lg:mt-0 lg:p-15 dark:bg-night">
                         <SuperTitle subtitle="about the company" />
-                        <h2 className="text-2xl md:text-3xl mt-3 mb-5 font-semibold leading-tight">Your trusted
-                        partner for modern web development and digital innovation</h2>
-                        <p className="dark:text-gray-400">PlanCodeDeploy is a full-service web development agency dedicated to helping businesses succeed in an increasingly digital world. We specialize in designing and developing high-performance websites, scalable web applications, and intuitive user experiences that align with your business goals.</p>
+                        <motion.h2 
+                         initial={{opacity:0, y:100 }} transition={{duration:1, delay:0.2}} whileInView={{opacity:1, y:0}}
+                        className="text-2xl md:text-3xl mt-3 mb-5 font-semibold leading-tight">Your trusted partner for modern web development and digital innovation</motion.h2>
+
+                        <motion.p  initial={{opacity:0, y:100 }} transition={{duration:1, delay:0.4}} whileInView={{opacity:1, y:0}} className="dark:text-gray-400">PlanCodeDeploy is a full-service web development agency dedicated to helping businesses succeed in an increasingly digital world. We specialize in designing and developing high-performance websites, scalable web applications, and intuitive user experiences that align with your business goals.</motion.p>
                     </div>
                 </div>
             </section>

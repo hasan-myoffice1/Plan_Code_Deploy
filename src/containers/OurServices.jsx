@@ -1,6 +1,7 @@
 import SectionTitle from './../components/SectionTitle';
 import { ArrowRight, ChartLine, PanelsTopLeft, PencilRuler, PencilSparkles } from 'lucide-react';
 import { Link } from 'react-router';
+import { motion } from 'motion/react';
 
 const servicesSection = {
     subtitle: 'Our Services',
@@ -36,6 +37,31 @@ const services = [
 ];
 
 const OurServices = () => {
+    const container = {
+        hidden: {},
+        show: {
+            transition: {
+                staggerChildren: 0.3
+            }
+        }
+    };
+
+    const item = {
+        hidden: {
+            opacity: 0,
+            y: 100
+        },
+        show: {
+            opacity: 1,
+            y: 0,
+            transition: {
+                duration: 0.8,
+                ease: 'easeOut'
+            }
+        },
+        
+    };
+
     return (
          <section>
             <div className="content-view">
@@ -43,13 +69,20 @@ const OurServices = () => {
                     <SectionTitle data={servicesSection} />
                 </div>
 
-                <div className="grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-4">
+                <motion.div
+                    className="grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-4"
+                    variants={container}
+                    initial="hidden"
+                    whileInView="show"
+                    viewport={{ once: true, amount: 0.2 }}
+                >
                     {services.map((service) => {
                         const Icon = service.icon;
 
                         return (
-                            <article
+                            <motion.article
                                 key={service.link}
+                                variants={item}
                                 className="rounded-xl border-2 border-gray-100 bg-white p-6 hover:scale-105 duration-300 transition-all hover:border-primaryColor dark:border-gray-700 dark:bg-gray-800 shadow-xl"
                             >
                                 <h3 className="text-xl font-semibold">{service.title}</h3>
@@ -69,10 +102,12 @@ const OurServices = () => {
                                     More details
                                     <ArrowRight className="size-5 text-primaryColor" />
                                 </Link>
-                            </article>
+                            </motion.article>
                         );
                     })}
-                </div>
+                    
+                </motion.div>
+                
             </div>
         </section>
     );
