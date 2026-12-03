@@ -6,6 +6,7 @@ import Button from './../components/Button';
 import ThemeToggle from './../components/ThemeToggle';
 import Logo from "../components/Logo";
 import SideBar from './../components/SideBar';
+import { motion } from 'motion/react';
 
 const Header = () => {
     const [isSidebarOpen, setIsSidebarOpen] = useState(false);
@@ -14,7 +15,11 @@ const Header = () => {
 
     return (
         <>
-            <header className='py-2 transition-colors sticky top-0 bg-day dark:bg-night z-50'>
+            <motion.header
+            initial={{y:-100}}
+            animate={{y:0}}
+            transition={{duration:1}}
+            className='py-2 transition-colors sticky top-0 bg-day dark:bg-night z-50'>
                 <div className='content-view hidden md:flex flex-wrap justify-between items-center mx-auto'>
                     <Logo data={'max-w-60'} />
                     <Nav />
@@ -38,7 +43,7 @@ const Header = () => {
                         </button>
                     </div>
                 </div>
-            </header>
+            </motion.header>
 
             <SideBar isOpen={isSidebarOpen} onClose={() => setIsSidebarOpen(false)} />
         </>

@@ -7,24 +7,13 @@ const Button = ({ data = {} }) => {
     const link = data.link || '/';
     const bclass = data.class || 'bg-primaryColor text-white';
 
-    const btnAnimate = {
-        hidden: {
-            opacity: 0,
-            y: 120
-        },
-        show: {
-            opacity: 1,
-            scale: 1,
-            y: 0,
-            transition: {
-                duration: 1
-            }
-        }
-    }
+
 
     return (
         <motion.button className={`${bclass} px-7 py-3 transition-all hover:translate-y-1 duration-300 rounded-full`}
-            variants={{ ...btnAnimate }}
+         initial={{scale:0}}
+         transition={{duration:1.5}}
+         whileInView={{scale:1}}
         >
             <Link to={link}>{text}</Link>
         </motion.button>

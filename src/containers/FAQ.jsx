@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
 import SectionTitle from './../components/SectionTitle';
+import { motion } from 'motion/react';
 
 const faqSection = {
     subtitle: 'common questions',
@@ -39,22 +40,31 @@ const FAQ = () => {
             <div className="content-view">
                 <div className="mx-auto mb-25 text-center xl:w-160">
                     <SectionTitle data={faqSection} />
-                    <p>Find answers to common questions about planning, building, and supporting your website.</p>
+                    <motion.p 
+                    initial={{opacity:0, y:100 }} transition={{duration:1, delay:0.5}} whileInView={{opacity:1, y:0}}>
+                        Find answers to common questions about planning, building, and supporting your website.
+                    </motion.p>
                 </div>
 
                 <div className="grid grid-cols-1 items-center gap-10 md:grid-cols-12">
                     <div className="md:col-span-4">
                         <img src="/homeHeroImg.png" alt="Website development project illustration" className="h-auto w-full rounded-2xl object-cover" />
                     </div>
-                    <div className="divide-y divide-gray-200 md:col-span-8 dark:divide-gray-700">
+                    <div
+                    className="divide-y divide-gray-200 md:col-span-8 dark:divide-gray-700">
                         {faqItems.map((item, index) => {
                             const isOpen = openIndex === index;
                             const questionId = `faq-question-${index}`;
                             const answerId = `faq-answer-${index}`;
 
                             return (
-                                <div key={item.question} className="py-2">
-                                    <h3>
+                                <div
+                                 key={item.question} className="py-2">
+                                    <motion.h3
+                                    initial={{y:40, opacity:0}}
+                                    transition={{ duration:1}}
+                                    whileInView={{y:0, opacity:1}}
+                                    >
                                         <button
                                             id={questionId}
                                             type="button"
@@ -69,7 +79,7 @@ const FAQ = () => {
                                                 className={`size-5 shrink-0 text-primaryColor transition-transform ${isOpen ? 'rotate-180' : ''}`}
                                             />
                                         </button>
-                                    </h3>
+                                    </motion.h3>
                                     <div
                                         id={answerId}
                                         role="region"
@@ -77,7 +87,11 @@ const FAQ = () => {
                                         hidden={!isOpen}
                                         className="pb-4 text-gray-700 dark:text-gray-300"
                                     >
-                                        <p>{item.answer}</p>
+                                        <motion.p
+                                        initial={{opacity:0}}
+                                        transition={{ duration:0.5}}
+                                        whileInView={{ opacity:1}}
+                                        >{item.answer}</motion.p>
                                     </div>
                                 </div>
                             );

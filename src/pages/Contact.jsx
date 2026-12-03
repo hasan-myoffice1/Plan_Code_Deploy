@@ -6,6 +6,7 @@ import HeroContact from '/src/assets/contactpagehero.png';
 import CTA from '../containers/CTA';
 import { socialIcons } from '/src/containers/FooterLinks.jsx';
 import { Mail } from 'lucide-react';
+import { motion } from 'motion/react';
 
 
 const Contact = () => {
@@ -26,9 +27,16 @@ const Contact = () => {
                     <div className="grid grid-cols-1 gap-10 lg:grid-cols-2 lg:p-20 items-center">
                         <div>
                             <img src="/favicon.svg" alt="company logo" title='Plan code deploy logo' />
-                            <h2 className='text-2xl md:text-3xl lg:leading-16 leading-normal font-semibold mt-3'>Send us a Message.</h2>
-                            <p>Have a question, project idea, or partnership opportunity? We'd love to hear from you. Fill out the form, and one of our specialists will get back to you as soon as possible.</p>
-                            <div className="social-links flex gap-5 mt-3">
+                            <motion.h2 
+                             initial={{opacity:0, y:100 }} transition={{duration:1}} whileInView={{opacity:1, y:0}}
+                            className='text-2xl md:text-3xl lg:leading-16 leading-normal font-semibold mt-3'>Send us a Message.</motion.h2>
+
+                            <motion.p 
+                             initial={{opacity:0, y:100 }} transition={{duration:1, delay:0.4}} whileInView={{opacity:1, y:0}}
+                            >Have a question, project idea, or partnership opportunity? We'd love to hear from you. Fill out the form, and one of our specialists will get back to you as soon as possible.</motion.p>
+                            <motion.div
+                             initial={{opacity:0, y:100 }} transition={{duration:1, delay:0.6}} whileInView={{opacity:1, y:0}}
+                            className="social-links flex gap-5 mt-3">
                                 {socialIcons.map((social) => (
                                     <a
                                     key={social.label}
@@ -40,12 +48,12 @@ const Contact = () => {
                                     <img src={social.icon} alt={social.label} className='size-7'/>
                                     </a>
                                 ))}
-                            </div>
-                            <a href="mailto:PlanCodeDeploy@gmail.com"
+                            </motion.div>
+                            <motion.a  initial={{opacity:0, y:100 }} transition={{duration:1, delay:0.7}} whileInView={{opacity:1, y:0}} href="mailto:PlanCodeDeploy@gmail.com"
                                 className="flex lg:mt-20 mt-10 items-center gap-3 text-xl hover:text-primaryColor transition-all">
                                 <Mail  className={'size-5'}/>
                                 <span>info@plancodedeploy.com</span>
-                            </a>
+                            </motion.a>
                         </div>
                         {/* action="https://api.web3forms.com/submit" */}
                         <form id="contactForm" action="/contact"  method="POST" className="space-y-5 shadow-xl p-5 sm:p-10 rounded-2xl bg-white">

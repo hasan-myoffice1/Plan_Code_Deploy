@@ -13,6 +13,7 @@ import Header from '../containers/Header';
 import Footer from '../containers/Footer';
 import CTA from '../containers/CTA';
 import SuperTitle from '../components/SuperTitle';
+import { motion } from 'motion/react';
 
 const projects = [
     {
@@ -90,14 +91,17 @@ const Projects = () => (
                 />
                 <div className='content-view relative grid items-end gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:gap-20'>
                     <div>
-                        <div className='mb-6 inline-flex items-center gap-2 rounded-full border border-gray-200 px-4 py-2 text-sm font-semibold dark:border-gray-700'>
-                            
-                            Thoughtful work. Tangible impact.
-                        </div>
-                        <h1 className='max-w-4xl text-title-h1 font-semibold leading-tight'>
+                        
+                        <SuperTitle subtitle='Thoughtful work. Tangible impact.' />
+                   
+                        <motion.h1 
+                        initial={{y:40, opacity:0}}
+                        transition={{ duration:1,delay:0.5}}
+                        whileInView={{y:0, opacity:1}}
+                        className='max-w-4xl text-title-h1 font-semibold leading-tight'>
                             Digital experiences built to help{' '}
                             <span className='text-primaryColor'>businesses grow.</span>
-                        </h1>
+                        </motion.h1>
                     </div>
                     <div className='max-w-xl lg:pb-2'>
                         <p className='leading-8'>
@@ -131,7 +135,10 @@ const Projects = () => (
                             const ProjectIcon = project.Icon;
 
                             return (
-                                <article
+                                <motion.article
+                                    initial={{y:40, opacity:0}}
+                                    transition={{ duration:1,delay:0.5}}
+                                    whileInView={{y:0, opacity:1}}
                                     key={project.title}
                                     className='group overflow-hidden rounded-3xl border border-gray-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl dark:border-gray-700 dark:bg-night'
                                 >
@@ -206,7 +213,7 @@ const Projects = () => (
                                             </Link>
                                         )}
                                     </div>
-                                </article>
+                                </motion.article>
                             );
                         })}
                     </div>
