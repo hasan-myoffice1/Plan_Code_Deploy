@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Monoton&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
 @import "tailwindcss";
 @custom-variant dark (&:where(.dark, .dark *));
 
@@ -6,10 +6,10 @@
   --font-primary: "Open Sans", sans-serif;
   --color-primaryColor: #1A73E8;
   --color-night: #1B1E24;
-  --color-day: #FFFFFF;
+  --color-day: oklch(97% 0 none);
   --color-gray-section: #242831;
   --color-light-section: #F1F3F4;
-  --container-area: 1240px;
+  --container-area: 1350px;
 
   --text-title-h1 : clamp(1.75rem, 3.8vw + 1rem, 3.375rem);
   --text-title-h2 : clamp(1.75rem, 3.8vw + 1rem, 2.7rem);
@@ -26,5 +26,20 @@
     @apply py-20
   }
   p{@apply text-[18px] dark:text-gray-300 }
-  .content-view { @apply max-w-area px-5 mx-auto; }
+  .content-view { @apply max-w-area px-5 mx-auto;  }
+
+  .special-text{
+      background: radial-gradient(50% 50% at 50% 50%, rgba(237, 237, 237, 0.5) 12.02%, rgba(26, 115, 232, 0.59) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      text-fill-color: transparent;
+      font-family: "Monoton", sans-serif;
+      font-optical-sizing: auto;
+      font-variation-settings:
+          "ROND" 0;
+  }
 }
+
+/* Code */
+

@@ -11,9 +11,7 @@ const Button = ({ data = {} }) => {
 
     return (
         <motion.button className={`${bclass} px-7 py-3 transition-all hover:translate-y-1 duration-300 rounded-full`}
-         initial={{scale:0}}
-         transition={{duration:1.5}}
-         whileInView={{scale:1}}
+        
         >
             <Link to={link}>{text}</Link>
         </motion.button>

@@ -12,11 +12,13 @@ import Testimonials from '../containers/Testimonials';
 import OurServices from './../containers/OurServices';
 import Portfolio from './../containers/Portfolio';
 import { motion } from 'motion/react';
+import Line from '../components/Line';
+import HeroHome from '../components/HeroHome';
 
 
 
 
-const title = {subtitle:"Web Development Agency",text:'Web Development helps for', highlight:'your business', afterText:""}
+const title = {subtitle:"Web Development Agency _",text:'Web Development helps', highlight:'for your', afterText:"business"}
 
 const buttonInfo = { text: "Explore Our Services", link: "/contact", class: "bg-primaryColor text-white mt-10" };
 
@@ -72,8 +74,9 @@ const Home = () => {
     return (
         <>
             <Header/>
-            <Hero data={title} btnData={buttonInfo} descText= {desc} heroImg={heroImg}/>
-
+            <Line/>
+            <HeroHome data={title} btnData={buttonInfo} descText= {desc} heroImg={heroImg}/>
+            
             {/* About Company Section  */}
             <section className='bg-light-section dark:bg-gray-section'>
                 <div className="content-view">

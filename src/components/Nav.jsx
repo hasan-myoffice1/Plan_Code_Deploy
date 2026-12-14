@@ -1,6 +1,7 @@
 import { ChevronDown } from "lucide-react";
 import { NavLink } from 'react-router';
 import { useState } from 'react';
+import { motion } from 'motion/react';
 
 const navLinkClass = ({ isActive }) =>
     `transition-colors duration-200 ${isActive
@@ -31,8 +32,12 @@ const Nav = () => {
     const [isOpen, setIsOpen] = useState(false);
 
     return (
-        <nav className='flex flex-wrap items-center gap-10 uppercase font-semibold'>
-            <NavLink to="/" end className={navLinkClass}>Home</NavLink>
+        <motion.nav 
+            initial={{y:-100, opacity:0}}
+             animate={{y:0, opacity:1}}
+             transition={{duration:0.5, delay:0.3}}
+        className='flex flex-wrap items-center gap-10 uppercase font-semibold'>
+            <NavLink  to="/" end className={navLinkClass}>Home</NavLink>
 
             <div className="relative">
                 <button
@@ -42,6 +47,7 @@ const Nav = () => {
                     aria-expanded={isOpen}
                 >
                     <NavLink to="/services" className={navLinkClass}>Services</NavLink>
+
                     <ChevronDown className='text-primaryColor' />
                 </button>
 
@@ -61,10 +67,12 @@ const Nav = () => {
                 )}
             </div>
 
-            <NavLink to="/projects" className={navLinkClass}>Projects</NavLink>
-            <NavLink to="/about" className={navLinkClass}>About</NavLink>
+            <NavLink   to="/projects" className={navLinkClass}>Projects</NavLink>
+
+            <NavLink
+              to="/about" className={navLinkClass}>About</NavLink>
             <NavLink to="/contact" className={navLinkClass}>Contact</NavLink>
-        </nav>
+        </motion.nav>
     );
 };
 
