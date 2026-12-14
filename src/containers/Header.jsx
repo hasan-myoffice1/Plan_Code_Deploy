@@ -16,17 +16,18 @@ const Header = () => {
     return (
         <>
             <motion.header
-            initial={{y:-100}}
-            animate={{y:0}}
-            transition={{duration:1}}
-            className='py-2 transition-colors sticky top-0 bg-day dark:bg-night z-50'>
-                <div className='content-view hidden md:flex flex-wrap justify-between items-center mx-auto'>
+            className='transition-colors sticky top-2 z-50'>
+                <div className='content-view hidden md:flex flex-wrap justify-between items-center mx-auto  bg-day dark:bg-night py-3 rounded-2xl'>
                     <Logo data={'max-w-60'} />
                     <Nav />
-                    <div className='flex gap-5 items-center'>
+                    <motion.div 
+                    initial={{y:-100, opacity:0}}
+                    animate={{y:0, opacity:1}}
+                    transition={{duration:0.8, delay:1}}
+                    className='flex gap-5 items-center'>
                         <ThemeToggle />
                         <Button data={buttonInfo} />
-                    </div>
+                    </motion.div>
                 </div>
 
                 <div className='content-view md:hidden flex flex-wrap justify-between items-center mx-auto'>

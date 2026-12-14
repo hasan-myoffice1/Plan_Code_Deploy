@@ -8,6 +8,7 @@ import UIUXDesign from './pages/UIUXDesign';
 import ContentWriting from './pages/ContentWriting';
 import SEO from './pages/SEO';
 import Projects from './pages/Projects';
+import NotFound from './pages/NotFound';
 
 function App() {
  
@@ -24,6 +25,7 @@ function App() {
          <Route path='/services/seo' element={<SEO/>}/>
          <Route path='/projects' element={<Projects/>}/>
          <Route path='/contact' element={<Contact/>}/>
+         <Route path='*' element={<NotFound/>}/>
       </Routes>
       
     </>
