@@ -7,10 +7,8 @@ import { motion } from 'motion/react';
 
 const Footer = () => {
     return (
-        <motion.footer 
-        initial={{opacity:0}}
-        transition={{duration:1.5}}
-        whileInView={{opacity:1}}
+        <footer 
+        
         className='bg-gray-900 py-20'>
             <div className="content-view grid lg:grid-cols-5 gap-10 text-gray-400 items-baseline">
                 <div className='md:col-span-2'>
@@ -74,7 +72,7 @@ const Footer = () => {
     
             <p className="max-w-area mx-auto text-center border-t border-gray-700 pt-10 mt-10">© 2026 PlanCodeDeploy. All Rights Reserved.</p>
             
-        </motion.footer>
+        </footer>
     );
 };
 

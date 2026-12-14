@@ -2,10 +2,11 @@ import { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
 import SectionTitle from './../components/SectionTitle';
 import { motion } from 'motion/react';
+import faqImg from "/homeHeroImg.png";
 
 const faqSection = {
     subtitle: 'common questions',
-    title: 'Frequently asked questions about our services',
+    title: '',
     extraClass: 'max-w-170 mx-auto',
 };
 
@@ -36,22 +37,37 @@ const FAQ = () => {
     const [openIndex, setOpenIndex] = useState(0);
 
     return (
-        <section className='bg-light-section dark:bg-gray-section'>
-            <div className="content-view">
-                <div className="mx-auto mb-25 text-center xl:w-160">
-                    <SectionTitle data={faqSection} />
+        <section>
+            <div className="content-view py-40">
+                <div className="mb-25 xl:w-160">
+                    
+                    {/* <SectionTitle data={faqSection} />
+  
                     <motion.p 
                     initial={{opacity:0, y:100 }} transition={{duration:1, delay:0.5}} whileInView={{opacity:1, y:0}}>
                         Find answers to common questions about planning, building, and supporting your website.
-                    </motion.p>
+                    </motion.p> */}
                 </div>
 
-                <div className="grid grid-cols-1 items-center gap-10 md:grid-cols-12">
-                    <div className="md:col-span-4">
-                        <img src="/homeHeroImg.png" alt="Website development project illustration" className="h-auto w-full rounded-2xl object-cover" />
-                    </div>
+                <div className="grid grid-cols-1 items-center gap-20 md:grid-cols-12">
+                    <motion.div
+                      initial={{opacity:0, y:100 }} transition={{duration:1, delay:1}} whileInView={{opacity:1, y:0}}
+                     className="md:col-span-5">
+                        {/* <img src={faqImg} alt="Website development project illustration" className="h-auto w-full rounded-2xl object-cover" /> */}
+                       
+                        <SectionTitle data={faqSection} />
+                        <motion.h2 
+                        initial={{opacity:0, y:100 }} transition={{duration:1, delay:0.5}} whileInView={{opacity:1, y:0}}
+                        className='block w-full text-[clamp(4rem,12vw,12.5rem)] leading-none special-text mt-2'>FAQ</motion.h2>
+  
+                        <motion.p 
+                        initial={{opacity:0, y:100 }} transition={{duration:1, delay:0.5}} whileInView={{opacity:1, y:0}}>
+                            Find answers to common questions about planning, building, and supporting your website.
+                        </motion.p>
+
+                    </motion.div>
                     <div
-                    className="divide-y divide-gray-200 md:col-span-8 dark:divide-gray-700">
+                    className="divide-y divide-gray-200 md:col-span-7 dark:divide-gray-700 bg-white/7 rounded-xl p-10">
                         {faqItems.map((item, index) => {
                             const isOpen = openIndex === index;
                             const questionId = `faq-question-${index}`;

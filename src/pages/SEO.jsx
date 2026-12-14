@@ -5,104 +5,20 @@ import Footer from '../containers/Footer';
 import CTA from '../containers/CTA';
 import Portfolio from '../containers/Portfolio';
 import SectionTitle from '../components/SectionTitle';
-import { ChartLine, CircleCheck, PanelsTopLeft, Search } from 'lucide-react';
+import { CircleCheck } from 'lucide-react';
+import {
+    approachDescription,
+    approachSection,
+    buttonInfo,
+    desc,
+    seoApproach,
+    seoServices,
+    servicesDescription,
+    servicesSection,
+    title,
+} from '../data/pages/seo';
 
 const SEO = () => {
-    const title = {
-        subtitle: "search engine optimization",
-        text: "Get found by",
-        highlight: " the right audience",
-        afterText: "",
-    };
-
-    const buttonInfo = {
-        text: "our all Services",
-        link: "/services",
-        class: "bg-primaryColor text-white mt-10",
-    };
-
-    const desc = "We improve your website's search visibility with practical SEO strategies that attract relevant visitors and support sustainable business growth.";
-
-    const approachSection = {
-        subtitle: "search optimization",
-        title: "A Smarter Approach to SEO",
-        extraClass: "max-w-190 mx-auto",
-    };
-
-    const servicesSection = {
-        subtitle: "SEO services",
-        title: "Search Engine Optimization Services",
-        extraClass: "max-w-190 mx-auto",
-    };
-
-    const seoApproach = [
-        {
-            number: "01",
-            title: "Audit",
-            description: "Identify technical issues and opportunities that affect your website's search performance.",
-            icon: <Search />,
-        },
-        {
-            number: "02",
-            title: "Optimize",
-            description: "Improve your site structure, content, and on-page signals for users and search engines.",
-            icon: <PanelsTopLeft />,
-        },
-        {
-            number: "03",
-            title: "Measure",
-            description: "Track meaningful search performance indicators and use insights to guide ongoing improvements.",
-            icon: <ChartLine />,
-        },
-    ];
-
-    const seoServices = [
-        {
-            number: "01",
-            title: "Technical SEO",
-            description: "Improve the technical foundations that help search engines crawl, understand, and index your website.",
-            features: [
-                "Technical SEO Audits",
-                "Site Structure Improvements",
-                "Indexing & Crawlability",
-                "Website Speed Optimization",
-            ],
-        },
-        {
-            number: "02",
-            title: "On-Page Optimization",
-            description: "Make each important page more useful to visitors and easier for search engines to understand.",
-            features: [
-                "Page Content Optimization",
-                "Metadata & Headings",
-                "Internal Linking",
-                "Image Optimization",
-            ],
-        },
-        {
-            number: "03",
-            title: "Keyword Strategy",
-            description: "Focus your content on relevant searches that align with your audience and business objectives.",
-            features: [
-                "Keyword Research",
-                "Search Intent Analysis",
-                "Topic Opportunities",
-                "Content Recommendations",
-            ],
-        },
-        {
-            number: "04",
-            title: "Local SEO & Reporting",
-            description: "Strengthen local visibility and understand progress with clear, useful performance reporting.",
-            features: [
-                "Local SEO",
-                "Business Listing Guidance",
-                "Performance Reporting",
-                "Ongoing Recommendations",
-            ],
-        },
-    ];
-
     return (
         <>
             <Header />
@@ -112,23 +28,25 @@ const SEO = () => {
                 <div className='content-view'>
                     <div className='max-w-230 m-auto text-center'>
                         <SectionTitle data={approachSection} />
-                        <p>
-                            Effective SEO connects technical foundations, helpful content, and ongoing measurement to build long-term organic visibility.
-                        </p>
+                        <p>{approachDescription}</p>
                     </div>
                     <div className='flex flex-wrap justify-around pt-15 gap-10'>
-                        {seoApproach.map((step) => (
-                            <div key={step.number} className='text-center max-w-60'>
-                                <div className='text-5xl flex font-semibold justify-center items-center gap-5'>
-                                    {step.number}
-                                    <span className='p-2 border border-primaryColor/50 rounded-md'>
-                                        {step.icon}
-                                    </span>
+                        {seoApproach.map((step) => {
+                            const Icon = step.icon;
+
+                            return (
+                                <div key={step.number} className='text-center max-w-60'>
+                                    <div className='text-5xl flex font-semibold justify-center items-center gap-5'>
+                                        {step.number}
+                                        <span className='p-2 border border-primaryColor/50 rounded-md'>
+                                            <Icon />
+                                        </span>
+                                    </div>
+                                    <h3 className='text-xl mt-4 font-bold'>{step.title}</h3>
+                                    <p>{step.description}</p>
                                 </div>
-                                <h3 className='text-xl mt-4 font-bold'>{step.title}</h3>
-                                <p>{step.description}</p>
-                            </div>
-                        ))}
+                            );
+                        })}
                     </div>
                 </div>
             </section>
@@ -136,9 +54,7 @@ const SEO = () => {
             <section className='bg-white dark:bg-gray-900'>
                 <div className='content-view max-w-230 mx-auto text-center'>
                     <SectionTitle data={servicesSection} />
-                    <p className='mt-6'>
-                        From technical fixes to content optimization, we help your website become easier to discover, navigate, and grow.
-                    </p>
+                    <p className='mt-6'>{servicesDescription}</p>
                     <div className='mt-12 grid gap-6 text-left md:grid-cols-2'>
                         {seoServices.map((service) => (
                             <div

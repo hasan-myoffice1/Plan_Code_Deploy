@@ -49,7 +49,7 @@ const OurServices = () => {
     const item = {
         hidden: {
             opacity: 0,
-            y: 100
+            y: 200
         },
         show: {
             opacity: 1,
@@ -64,17 +64,17 @@ const OurServices = () => {
 
     return (
          <section>
-            <div className="content-view">
+            <div className="content-view p-40">
                 <div className="mb-25  xl:w-160">
                     <SectionTitle data={servicesSection} />
                 </div>
 
                 <motion.div
-                    className="grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-4"
+                    className="grid grid-cols-1 gap-8 md:grid-cols-2 xl:grid-cols-4"
                     variants={container}
                     initial="hidden"
                     whileInView="show"
-                    viewport={{ once: true, amount: 0.2 }}
+                    
                 >
                     {services.map((service) => {
                         const Icon = service.icon;
@@ -83,11 +83,11 @@ const OurServices = () => {
                             <motion.article
                                 key={service.link}
                                 variants={item}
-                                className="rounded-xl border-2 border-gray-100 bg-white p-6 hover:scale-105 duration-300 transition-all hover:border-primaryColor dark:border-gray-700 dark:bg-gray-800 shadow-xl"
+                                className="rounded-xl border-2 border-gray-100 bg-white p-6 hover:scale-105 duration-300 transition-all hover:border-primaryColor dark:border-gray-500/50 dark:bg-day/5 shadow-xl"
                             >
                                 <h3 className="text-xl font-semibold">{service.title}</h3>
 
-                                <div className="mt-8 text-primaryColor">
+                                <div className="mt-8">
                                     <Icon className="size-16 border-b border-primaryColor/40 pb-4" />
                                 </div>
 

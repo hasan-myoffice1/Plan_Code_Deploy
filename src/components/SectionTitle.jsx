@@ -8,7 +8,7 @@ const SectionTitle = (t) => {
         <>
             <SuperTitle subtitle={t.data.subtitle} />
             <motion.h2  
-              initial={{opacity:0, y:100 }} transition={{duration:1.5}} whileInView={{opacity:1, y:0}}
+              initial={{opacity:0, x:200 }} transition={{duration:1}} whileInView={{opacity:1, x:0}}
             className={`text-title-h2 mb-6 lg:leading-16 leading-normal font-semibold mt-3 ${t.data.extraClass}`}>{t.data['title']}</motion.h2>
         </>
     );

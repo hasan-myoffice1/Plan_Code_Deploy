@@ -26,7 +26,7 @@
     @apply py-20
   }
   p{@apply text-[18px] dark:text-gray-300 }
-  .content-view { @apply max-w-area px-5 mx-auto;  }
+  .content-view { @apply max-w-area px-5 mx-auto overflow-hidden;}
 
   .special-text{
       background: radial-gradient(50% 50% at 50% 50%, rgba(237, 237, 237, 0.5) 12.02%, rgba(26, 115, 232, 0.59) 100%);

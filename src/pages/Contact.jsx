@@ -7,16 +7,10 @@ import CTA from '../containers/CTA';
 import { socialIcons } from '/src/containers/FooterLinks.jsx';
 import { Mail } from 'lucide-react';
 import { motion } from 'motion/react';
+import { buttonInfo, contactIntro, desc, title } from '../data/pages/contact';
 
 
 const Contact = () => {
-
-    const title = {subtitle:"Get In Touch",text:"Let's", highlight:'Discuss ', afterText:"your next digital project"}
-
-    const buttonInfo = { text: "Contact now", link: "#contactForm", class: "bg-primaryColor text-white mt-10" };
-
-    const desc = "Whether you need a business website, custom web application, UI/UX design, or ongoing website support, our team is ready to help. Contact us today and let's build a digital solution that drives measurable business growth."
-
     return (
         <>
           <Header/>
@@ -33,7 +27,7 @@ const Contact = () => {
 
                             <motion.p 
                              initial={{opacity:0, y:100 }} transition={{duration:1, delay:0.4}} whileInView={{opacity:1, y:0}}
-                            >Have a question, project idea, or partnership opportunity? We'd love to hear from you. Fill out the form, and one of our specialists will get back to you as soon as possible.</motion.p>
+                            >{contactIntro}</motion.p>
                             <motion.div
                              initial={{opacity:0, y:100 }} transition={{duration:1, delay:0.6}} whileInView={{opacity:1, y:0}}
                             className="social-links flex gap-5 mt-3">
