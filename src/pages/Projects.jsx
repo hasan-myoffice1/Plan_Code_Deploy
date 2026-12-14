@@ -1,14 +1,6 @@
 import {
     ArrowDownRight,
     ArrowUpRight,
-    Bug,
-    Camera,
-    Code2,
-    HeartPulse,
-    Map,
-    Sparkles,
-    UtensilsCrossed,
-    UserRound, ShoppingCart
 } from 'lucide-react';
 import { Link } from 'react-router';
 import Header from '../containers/Header';
@@ -16,98 +8,7 @@ import Footer from '../containers/Footer';
 import CTA from '../containers/CTA';
 import SuperTitle from '../components/SuperTitle';
 import { motion } from 'motion/react';
-const projects = [
-    {
-        title: 'Objects of enduring purpose, beyond passing trends.',
-        category: 'ecommerce website',
-        description:
-            'Demo concept for a welcoming clinic website, with clear care information, provider profiles, and a simple appointment request journey.',
-        highlights: ['ecommerce website', 'Woocommerce', 'Shoping App'],
-        status: 'Demo project',
-        liveUrl: 'https://hasan-myoffice2.github.io/Tailwind-Pro-One/',
-        visualTitle: 'Considered Pieces, Thoughtfully Made',
-        visualNote: 'People-first · Accessible · Clear',
-        visual: 'from-teal-950 via-teal-800 to-cyan-500',
-        Icon: ShoppingCart,
-    },
-    {
-        title: 'Graeme Wallace Canvas Art',
-        category: 'Photography & E-commerce',
-        description:
-            'An online gallery and storefront for Scottish landscape and wildlife photography, featuring monochrome prints, framed options, and dedicated product pages.',
-        highlights: ['Panoramic landscapes', 'Wildlife portraits', 'Fine art prints'],
-        status: 'Live project',
-        liveUrl: 'https://gw4ca.com/',
-        visualTitle: 'Landscapes captured in monochrome',
-        visualNote: 'Fine art photography · Prints · Framed work',
-        visual: 'from-stone-950 via-slate-800 to-zinc-500',
-        Icon: Camera,
-    },
-    {
-        title: 'Artify Techspace',
-        category: 'Digital Agency',
-        description:
-            'A digital agency website showcasing AI, web and mobile development, automation, and marketing services alongside featured case studies.',
-        highlights: ['AI & engineering', 'Web and mobile apps', 'Digital marketing'],
-        status: 'Live project',
-        liveUrl: 'https://artifytechspace.com/',
-        visualTitle: 'Design faster. Launch smarter.',
-        visualNote: 'AI · Web · Mobile',
-        visual: 'from-indigo-950 via-violet-800 to-fuchsia-500',
-        Icon: Code2,
-    },
-    {
-        title: 'Pest Control Max',
-        category: 'Home Services',
-        description:
-            'A lead-focused pest control website that makes it easy to explore services, request a quote, and reach a local expert any time.',
-        highlights: ['Service discovery', '24/7 contact messaging', 'Quote-focused design'],
-        status: 'Live project',
-        liveUrl: 'https://pestcontrolmax.com/',
-        visualTitle: 'Pest control, made simple',
-        visualNote: 'Local expertise · Always available',
-        visual: 'from-emerald-950 via-emerald-800 to-lime-600',
-        Icon: Bug,
-    },
-    {
-        title: 'Saimun Al Bashar Portfolio',
-        category: 'Personal Portfolio',
-        description:
-            'A personal portfolio presenting web development, UI/UX, WordPress, and SEO services alongside project work and a clear contact path.',
-        highlights: ['Service showcase', 'Project gallery', 'Contact-focused flow'],
-        status: 'Live project',
-        liveUrl: 'https://saimunallbashar.netlify.app/',
-        visualTitle: 'A portfolio built to connect',
-        visualNote: 'Web development · Design · SEO',
-        visual: 'from-slate-950 via-blue-900 to-indigo-600',
-        Icon: UserRound,
-    },
-    
-    {
-        title: 'Wanderly Travel',
-        category: 'Travel',
-        description:
-            'Demo concept for a travel discovery experience that brings destinations, curated trips, and trip-planning details together.',
-        highlights: ['Destination discovery', 'Curated itineraries', 'Trip planning'],
-        status: 'Demo concept',
-        visualTitle: 'Find your somewhere',
-        visualNote: 'Discover · Plan · Go',
-        visual: 'from-indigo-950 via-violet-800 to-fuchsia-500',
-        Icon: Map,
-    },
-    {
-        title: 'Gather & Grain',
-        category: 'Restaurant',
-        description:
-            'Demo concept for a contemporary restaurant website featuring the menu, restaurant story, location, and reservation information.',
-        highlights: ['Menu presentation', 'Restaurant story', 'Reservation details'],
-        status: 'Demo concept',
-        visualTitle: 'A table worth gathering for',
-        visualNote: 'Good food · Good company',
-        visual: 'from-orange-950 via-rose-900 to-amber-600',
-        Icon: UtensilsCrossed,
-    },
-];
+import { projects } from '../data/pages/projects';
 
 const Projects = () => (
     <>

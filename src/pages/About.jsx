@@ -9,14 +9,15 @@ import WorkProcess from './../containers/WorkProcess';
 import Testimonials from './../containers/Testimonials';
 import SuperTitle from '../components/SuperTitle';
 import { motion } from 'motion/react';
+import {
+    aboutCompanyDescription,
+    aboutCompanyTitle,
+    buttonInfo,
+    desc,
+    title,
+} from '../data/pages/about';
 
 <img src="/src/assets//aboutpage.png" alt="" />
-
-const title = {subtitle:"about Plan Code Deploy",text:'Building reliable ', highlight:'Digital Solution', afterText:"for ambitious businesses"}
-
-const buttonInfo = { text: "Our Services", link: "/services", class: "bg-primaryColor text-white mt-10" };
-
-const desc = "At PlanCodeDeploy, we combine strategy, design, and development to create modern websites and web applications that help businesses strengthen their online presence, improve customer experiences, and achieve sustainable growth."
 
 const About = () => {
     return (
@@ -34,9 +35,9 @@ const About = () => {
                         <SuperTitle subtitle="about the company" />
                         <motion.h2 
                          initial={{opacity:0, y:100 }} transition={{duration:1, delay:0.2}} whileInView={{opacity:1, y:0}}
-                        className="text-2xl md:text-3xl mt-3 mb-5 font-semibold leading-tight">Your trusted partner for modern web development and digital innovation</motion.h2>
+                        className="text-2xl md:text-3xl mt-3 mb-5 font-semibold leading-tight">{aboutCompanyTitle}</motion.h2>
 
-                        <motion.p  initial={{opacity:0, y:100 }} transition={{duration:1, delay:0.4}} whileInView={{opacity:1, y:0}} className="dark:text-gray-400">PlanCodeDeploy is a full-service web development agency dedicated to helping businesses succeed in an increasingly digital world. We specialize in designing and developing high-performance websites, scalable web applications, and intuitive user experiences that align with your business goals.</motion.p>
+                        <motion.p  initial={{opacity:0, y:100 }} transition={{duration:1, delay:0.4}} whileInView={{opacity:1, y:0}} className="dark:text-gray-400">{aboutCompanyDescription}</motion.p>
                     </div>
                 </div>
             </section>

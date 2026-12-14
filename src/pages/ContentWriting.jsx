@@ -5,104 +5,20 @@ import Footer from '../containers/Footer';
 import CTA from '../containers/CTA';
 import Portfolio from '../containers/Portfolio';
 import SectionTitle from '../components/SectionTitle';
-import { CircleCheck, FileText, PencilSparkles, Search } from 'lucide-react';
+import { CircleCheck } from 'lucide-react';
+import {
+    approachDescription,
+    approachSection,
+    buttonInfo,
+    contentApproach,
+    contentServices,
+    desc,
+    servicesDescription,
+    servicesSection,
+    title,
+} from '../data/pages/contentWriting';
 
 const ContentWriting = () => {
-    const title = {
-        subtitle: "content writing",
-        text: "Content that",
-        highlight: " connects",
-        afterText: " and converts",
-    };
-
-    const buttonInfo = {
-        text: "our all Services",
-        link: "/services",
-        class: "bg-primaryColor text-white mt-10",
-    };
-
-    const desc = "We create clear, compelling, and search-friendly content that communicates your value, builds trust, and helps turn visitors into customers.";
-
-    const approachSection = {
-        subtitle: "content strategy",
-        title: "Content Built Around Your Audience",
-        extraClass: "max-w-190 mx-auto",
-    };
-
-    const servicesSection = {
-        subtitle: "content writing services",
-        title: "Content Strategy & Copywriting",
-        extraClass: "max-w-190 mx-auto",
-    };
-
-    const contentApproach = [
-        {
-            number: "01",
-            title: "Discover",
-            description: "Understand your audience, business goals, and brand voice before creating content.",
-            icon: <Search />,
-        },
-        {
-            number: "02",
-            title: "Plan",
-            description: "Shape useful topics and content structures around customer needs and search intent.",
-            icon: <FileText />,
-        },
-        {
-            number: "03",
-            title: "Create",
-            description: "Write engaging, polished copy that makes your message clear and encourages action.",
-            icon: <PencilSparkles />,
-        },
-    ];
-
-    const contentServices = [
-        {
-            number: "01",
-            title: "Website Copywriting",
-            description: "Explain what makes your business valuable with clear, consistent copy across your website.",
-            features: [
-                "Home Page Copy",
-                "About Us Content",
-                "Service Page Copy",
-                "Brand Messaging",
-            ],
-        },
-        {
-            number: "02",
-            title: "Landing Page Content",
-            description: "Create focused landing page messaging that speaks to customer needs and supports conversions.",
-            features: [
-                "Campaign Landing Pages",
-                "Product Page Copy",
-                "Calls to Action",
-                "Conversion-Focused Messaging",
-            ],
-        },
-        {
-            number: "03",
-            title: "SEO Content Writing",
-            description: "Publish useful, reader-first content structured to support organic visibility and business goals.",
-            features: [
-                "Search-Friendly Articles",
-                "Topic Research",
-                "Content Optimization",
-                "Readable Page Structure",
-            ],
-        },
-        {
-            number: "04",
-            title: "Blog & Editorial Content",
-            description: "Share expertise and build audience trust with thoughtful, consistent editorial content.",
-            features: [
-                "Blog Posts",
-                "Editorial Planning",
-                "Content Refreshes",
-                "Consistent Brand Voice",
-            ],
-        },
-    ];
-
     return (
         <>
             <Header />
@@ -112,23 +28,25 @@ const ContentWriting = () => {
                 <div className='content-view'>
                     <div className='max-w-230 m-auto text-center'>
                         <SectionTitle data={approachSection} />
-                        <p>
-                            We combine audience research, thoughtful planning, and careful writing to deliver content that sounds like your brand and serves your customers.
-                        </p>
+                        <p>{approachDescription}</p>
                     </div>
                     <div className='flex flex-wrap justify-around pt-15 gap-10'>
-                        {contentApproach.map((step) => (
-                            <div key={step.number} className='text-center max-w-60'>
-                                <div className='text-5xl flex font-semibold justify-center items-center gap-5'>
-                                    {step.number}
-                                    <span className='p-2 border border-primaryColor/50 rounded-md'>
-                                        {step.icon}
-                                    </span>
+                        {contentApproach.map((step) => {
+                            const Icon = step.icon;
+
+                            return (
+                                <div key={step.number} className='text-center max-w-60'>
+                                    <div className='text-5xl flex font-semibold justify-center items-center gap-5'>
+                                        {step.number}
+                                        <span className='p-2 border border-primaryColor/50 rounded-md'>
+                                            <Icon />
+                                        </span>
+                                    </div>
+                                    <h3 className='text-xl mt-4 font-bold'>{step.title}</h3>
+                                    <p>{step.description}</p>
                                 </div>
-                                <h3 className='text-xl mt-4 font-bold'>{step.title}</h3>
-                                <p>{step.description}</p>
-                            </div>
-                        ))}
+                            );
+                        })}
                     </div>
                 </div>
             </section>
@@ -136,9 +54,7 @@ const ContentWriting = () => {
             <section className='bg-white dark:bg-gray-900'>
                 <div className='content-view max-w-230 mx-auto text-center'>
                     <SectionTitle data={servicesSection} />
-                    <p className='mt-6'>
-                        From first impressions to in-depth articles, we create useful content that makes your business easier to understand and engage with.
-                    </p>
+                    <p className='mt-6'>{servicesDescription}</p>
                     <div className='mt-12 grid gap-6 text-left md:grid-cols-2'>
                         {contentServices.map((service) => (
                             <div
