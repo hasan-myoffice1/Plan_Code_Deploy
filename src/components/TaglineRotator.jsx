@@ -21,7 +21,7 @@ const TaglineRotator = ({ taglines }) => {
                     animate={{ y: 0, opacity: 1 }}
                     exit={{ y: -30, opacity: 0 }}
                     transition={{ duration: 0.45, ease: 'easeInOut' }}
-                    className='w-full wrap-break-word leading-snug tracking-[1px] sm:tracking-[2px] text-[12px]  text-gray-400'
+                    className='w-full wrap-break-word leading-snug tracking-[1px] sm:tracking-[2px]   text-gray-400'
                 >
                     {taglines[taglineIndex]}
                 </motion.h4>

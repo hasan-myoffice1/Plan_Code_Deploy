@@ -84,7 +84,7 @@ const Testimonials = () => {
                                 type="button"
                                 onClick={() => changeTestimonial(-1)}
                                 aria-label="Previous testimonial"
-                                className="text-primaryColor transition-colors hover:text-blue-700"
+                                className="button-icon-animated text-primaryColor transition-colors hover:text-blue-700"
                             >
                                 <svg className="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 19l-7-7 7-7" />
@@ -94,7 +94,7 @@ const Testimonials = () => {
                                 type="button"
                                 onClick={() => changeTestimonial(1)}
                                 aria-label="Next testimonial"
-                                className="text-primaryColor transition-colors hover:text-blue-700"
+                                className="button-icon-animated text-primaryColor transition-colors hover:text-blue-700"
                             >
                                 <svg className="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7" />

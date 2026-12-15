@@ -1,6 +1,7 @@
 import { ChevronDown, X } from 'lucide-react';
 import { NavLink } from 'react-router';
 import { useState } from 'react';
+import ButtonLabel from './ButtonLabel';
 
 const navLinkClass = ({ isActive }) =>
     `block rounded-md px-3 py-2 text-base transition-colors duration-200 ${isActive
@@ -30,7 +31,7 @@ const SideBar = ({ isOpen, onClose }) => {
                     <button
                         type='button'
                         onClick={onClose}
-                        className='rounded-full p-2 text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-700'
+                        className='button-icon-animated rounded-full p-2 text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-700'
                         aria-label='Close Menu'
                     >
                         <X size={20} />
@@ -44,10 +45,10 @@ const SideBar = ({ isOpen, onClose }) => {
                         <button
                             type='button'
                             onClick={() => setIsServicesOpen(!isServicesOpen)}
-                            className='flex w-full items-center justify-between rounded-md px-3 py-2 text-left text-base text-gray-700 transition-colors hover:bg-gray-100 hover:text-blue-500 dark:text-gray-200 dark:hover:bg-gray-700 dark:hover:text-blue-400'
+                            className='button-animated button-animated--transparent flex w-full items-center justify-between rounded-md px-3 py-2 text-left text-base text-gray-700 transition-colors hover:bg-gray-100 hover:text-blue-500 dark:text-gray-200 dark:hover:bg-gray-700 dark:hover:text-blue-400'
                         >
-                            <span>Services</span>
-                            <ChevronDown className={`transition-transform ${isServicesOpen ? 'rotate-180' : ''}`} size={18} />
+                            <ButtonLabel text="Services" />
+                            <ChevronDown className={`button-animated__icon transition-transform ${isServicesOpen ? 'rotate-180' : ''}`} size={18} />
                         </button>
 
                         {isServicesOpen && (

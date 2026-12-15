@@ -1,10 +1,10 @@
 import { ChartLine, PanelsTopLeft, PencilRuler, PencilSparkles } from 'lucide-react';
 
 export const title = {
-    subtitle: "Our Services",
-    text: 'Professional web solutions designed for',
-    highlight: 'modern businesses',
-    afterText: "",
+    subtitle: "OUR ",
+    text: 'SERVICES',
+    highlight: 'Professional web solutions designed for',
+    afterText: "modern businesses",
 };
 
 export const buttonInfo = {

@@ -1,6 +1,6 @@
 export const title = {
-    subtitle: "Get In Touch",
-    text: "Let's",
+    subtitle: "Let's",
+    text: "Discuss",
     highlight: 'Discuss ',
     afterText: "your next digital project",
 };

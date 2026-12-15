@@ -43,7 +43,7 @@ const Nav = () => {
                 <button
                     type="button"
                     onClick={() => setIsOpen(!isOpen)}
-                    className="flex items-center gap-2 text-gray-700 transition-colors hover:text-blue-500 dark:text-gray-200 dark:hover:text-blue-400 uppercase"
+                    className="button-icon-animated flex items-center gap-2 text-gray-700 transition-colors hover:text-blue-500 dark:text-gray-200 dark:hover:text-blue-400 uppercase"
                     aria-expanded={isOpen}
                 >
                     <NavLink to="/services" className={navLinkClass}>Services</NavLink>

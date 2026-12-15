@@ -27,6 +27,7 @@ export default function ThemeToggle() {
     <button
       onClick={() => setIsDark(!isDark)}
       aria-label="Toggle Dark Mode"
+      className="button-icon-animated"
     >
       {isDark ?  <SunMedium /> : <Moon />}
     </button>

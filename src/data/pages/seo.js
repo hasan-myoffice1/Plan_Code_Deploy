@@ -1,7 +1,7 @@
 import { ChartLine, PanelsTopLeft, Search } from 'lucide-react';
 
 export const title = {
-    subtitle: "search engine optimization",
+    subtitle: "SEO",
     text: "Get found by",
     highlight: " the right audience",
     afterText: "",
