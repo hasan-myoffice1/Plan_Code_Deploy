@@ -37,7 +37,7 @@ const Header = () => {
                         <button
                             type='button'
                             onClick={() => setIsSidebarOpen(true)}
-                            className='rounded-full p-2 text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-700'
+                            className='button-icon-animated rounded-full p-2 text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-700'
                             aria-label='Open Menu'
                         >
                             <Menu />

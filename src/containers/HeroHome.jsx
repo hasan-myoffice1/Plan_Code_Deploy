@@ -1,17 +1,11 @@
 import { Mail } from 'lucide-react';
 import Button from '../components/Button';
-import TaglineRotator from '../components/TaglineRotator';
 import TextAni_type from '../components/TextAni_type';
 import { motion } from 'motion/react';
 import Line from '../components/Line';
 
 
-const taglines = [
-    'Turning ideas into digital experiences _',
-    'Designing and building brands for growth _',
-    'Creating websites that deliver results _',
-];
-
+const buttonInfo = { text: "Start Conversation", link: "/contact", class: "bg-primaryColor text-white mt-10" };
 const HeroHome = ({ data, btnData, descText }) => {
     return (
         <section className='min-h-[calc(100svh-4rem)] py-12 sm:py-16 md:py-20 relative' id='#top'>
@@ -40,6 +34,12 @@ const HeroHome = ({ data, btnData, descText }) => {
                    transition={{delay:2.2, duration:1}}
                    animate={{x:0, opacity:1}}
                 className='dark:text-gray-400 text-base/8 sm:text-lg/9 max-w-190 text-center'>{descText}</motion.p>
+               
+               <motion.div  initial={{x:500, opacity:0}}
+                   transition={{delay:2.4, duration:1}}
+                   animate={{x:0, opacity:1}}>
+                 <Button data={buttonInfo} />
+               </motion.div>
                
                <Line/>
 

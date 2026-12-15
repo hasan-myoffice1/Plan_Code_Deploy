@@ -1,8 +1,8 @@
 import { FileText, PencilSparkles, Search } from 'lucide-react';
 
 export const title = {
-    subtitle: "content writing",
-    text: "Content that",
+    subtitle: "content ",
+    text: "writing",
     highlight: " connects",
     afterText: " and converts",
 };

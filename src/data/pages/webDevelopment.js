@@ -1,8 +1,8 @@
 import { Database, PanelsTopLeft, Server } from 'lucide-react';
 
 export const title = {
-    subtitle: "web development",
-    text: 'Custom',
+    subtitle: "WEB",
+    text: 'development',
     highlight: ' web development',
     afterText: "solutions built for growth",
 };

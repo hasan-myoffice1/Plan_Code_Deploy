@@ -1,6 +1,6 @@
 export const title = {
-    subtitle: "about Plan Code Deploy",
-    text: 'Building reliable ',
+    subtitle: "ABOUT",
+    text: 'Plan Code Deploy ',
     highlight: 'Digital Solution',
     afterText: "for ambitious businesses",
 };

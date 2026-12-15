@@ -12,12 +12,14 @@ import Portfolio from './../containers/Portfolio';
 import SuperTitle from '../components/SuperTitle';
 import { motion } from 'motion/react';
 import { buttonInfo, desc, servicesData, title } from '../data/pages/services';
-
+import Line from '../components/Line';
 
 const Services = () => {
     return (
         <>
            <Header/>
+            <Line/>
+
            <Hero data={title} btnData={buttonInfo} descText= {desc} heroImg={HeroServices}/>
            {/* <!-- Services Section --> */}
            <section className='bg-light-section dark:bg-gray-section'>

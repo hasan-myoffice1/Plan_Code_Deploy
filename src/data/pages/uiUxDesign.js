@@ -1,8 +1,8 @@
 import { PanelsTopLeft, PencilRuler, Search } from 'lucide-react';
 
 export const title = {
-    subtitle: "UI/UX Design",
-    text: "Thoughtful",
+    subtitle: "UI/UX ",
+    text: "Design",
     highlight: " UI/UX design",
     afterText: " for digital products",
 };

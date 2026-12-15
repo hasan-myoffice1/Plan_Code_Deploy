@@ -3,6 +3,7 @@ import { ChevronDown } from 'lucide-react';
 import SectionTitle from './../components/SectionTitle';
 import { motion } from 'motion/react';
 import faqImg from "/homeHeroImg.png";
+import ButtonLabel from './../components/ButtonLabel';
 
 const faqSection = {
     subtitle: 'common questions',
@@ -87,12 +88,12 @@ const FAQ = () => {
                                             aria-expanded={isOpen}
                                             aria-controls={answerId}
                                             onClick={() => setOpenIndex(isOpen ? null : index)}
-                                            className="flex w-full items-center justify-between gap-4 py-4 text-left text-base font-semibold text-gray-900 sm:text-lg dark:text-gray-100"
+                                            className="button-animated button-animated--transparent flex w-full items-center justify-between gap-4 py-4 text-left text-base font-semibold text-gray-900 sm:text-lg dark:text-gray-100"
                                         >
-                                            {item.question}
+                                            <ButtonLabel text={item.question} />
                                             <ChevronDown
                                                 aria-hidden="true"
-                                                className={`size-5 shrink-0 text-primaryColor transition-transform ${isOpen ? 'rotate-180' : ''}`}
+                                                className={`button-animated__icon relative z-10 size-5 shrink-0 text-primaryColor transition-transform ${isOpen ? 'rotate-180' : ''}`}
                                             />
                                         </button>
                                     </motion.h3>

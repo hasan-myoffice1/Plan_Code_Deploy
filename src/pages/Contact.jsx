@@ -8,6 +8,7 @@ import { socialIcons } from '/src/containers/FooterLinks.jsx';
 import { Mail } from 'lucide-react';
 import { motion } from 'motion/react';
 import { buttonInfo, contactIntro, desc, title } from '../data/pages/contact';
+import ButtonLabel from '../components/ButtonLabel';
 
 
 const Contact = () => {
@@ -78,8 +79,8 @@ const Contact = () => {
 
                             <div className="text-right">
                             <button type="submit"
-                                className="w-full rounded-md bg-primaryColor px-8 py-2.5 text-peraFS font-medium text-white transition hover:bg-transparent border hover:text-primaryColor hover:border-primaryColor sm:w-auto">
-                                Send Message
+                                className="button-animated w-full rounded-md bg-primaryColor px-8 py-2.5 text-peraFS font-medium text-white transition hover:bg-transparent border hover:text-primaryColor hover:border-primaryColor sm:w-auto">
+                                <ButtonLabel text="Send Message" />
                             </button>
                             </div>
 
