@@ -64,8 +64,8 @@ const OurServices = () => {
 
     return (
          <section>
-            <div className="content-view p-40">
-                <div className="mb-25  xl:w-160">
+            <div className="content-view">
+                <div className="mb-10 sm:mb-16 xl:w-160">
                     <SectionTitle data={servicesSection} />
                 </div>
 

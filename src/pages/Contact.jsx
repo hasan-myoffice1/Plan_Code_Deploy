@@ -19,7 +19,7 @@ const Contact = () => {
 
             <section className='bg-light-section dark:bg-gray-section'>
                 <div className="content-view">
-                    <div className="grid grid-cols-1 gap-10 lg:grid-cols-2 lg:p-20 items-center">
+                    <div className="grid grid-cols-1 gap-10 lg:grid-cols-2 lg:p-10 xl:p-20 items-center">
                         <div>
                             <img src="/favicon.svg" alt="company logo" title='Plan code deploy logo' />
                             <motion.h2 

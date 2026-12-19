@@ -31,7 +31,7 @@ const TextAni_type = () => {
 
     return (
         <div>
-            <span aria-hidden="true" className='block w-full min-h-36 sm:min-h-50  text-[clamp(4rem,12vw,12.5rem)] leading-none special-text mt-2'>
+            <span aria-hidden="true" className='block w-full min-h-24 sm:min-h-36 md:min-h-50 text-[clamp(3.25rem,16vw,12.5rem)] leading-none special-text mt-2'>
                 {displayedText}
             </span>
         </div>

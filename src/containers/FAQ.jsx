@@ -39,8 +39,8 @@ const FAQ = () => {
 
     return (
         <section>
-            <div className="content-view py-40">
-                <div className="mb-25 xl:w-160">
+            <div className="content-view">
+                <div className="mb-10 sm:mb-16 xl:w-160">
                     
                     {/* <SectionTitle data={faqSection} />
   
@@ -50,7 +50,7 @@ const FAQ = () => {
                     </motion.p> */}
                 </div>
 
-                <div className="grid grid-cols-1 items-center gap-20 md:grid-cols-12">
+                <div className="grid grid-cols-1 items-center gap-10 md:gap-12 lg:gap-20 md:grid-cols-12">
                     <motion.div
                       initial={{opacity:0, y:100 }} transition={{duration:1, delay:1}} whileInView={{opacity:1, y:0}}
                      className="md:col-span-5">
@@ -68,7 +68,7 @@ const FAQ = () => {
 
                     </motion.div>
                     <div
-                    className="divide-y divide-gray-200 md:col-span-7 dark:divide-gray-700 bg-white/7 rounded-xl p-10">
+                    className="divide-y divide-gray-200 md:col-span-7 dark:divide-gray-700 bg-white/7 rounded-xl p-4 sm:p-6 lg:p-10">
                         {faqItems.map((item, index) => {
                             const isOpen = openIndex === index;
                             const questionId = `faq-question-${index}`;

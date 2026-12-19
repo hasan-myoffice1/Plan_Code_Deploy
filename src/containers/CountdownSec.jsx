@@ -23,7 +23,7 @@ const CountdownSec = () => {
     
     return (
         <section className='bg-linear-to-r from-[#0a1a3c] via-[#0f2f6b] to-[#1a4aa6] py-20 sm:py-20 font-Poppins'>
-            <div className="content-view grid grid-cols-2 lg:grid-cols-4 gap-10">
+            <div className="content-view grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-10">
                 {
                     statsData.map((item) => (
                         <div key={item.label} className="text-center max-w-60 text-gray-100">

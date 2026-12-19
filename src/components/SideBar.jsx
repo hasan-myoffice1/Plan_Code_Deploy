@@ -25,7 +25,7 @@ const SideBar = ({ isOpen, onClose }) => {
                 onClick={onClose}
             />
 
-            <aside className={`absolute right-0 top-0 h-full w-72 bg-white p-5 shadow-xl transition-transform duration-300 dark:bg-gray-900 ${isOpen ? 'translate-x-0' : 'translate-x-full'}`}>
+            <aside className={`absolute right-0 top-0 h-full w-[min(18rem,calc(100vw-1rem))] overflow-y-auto bg-white p-5 shadow-xl transition-transform duration-300 dark:bg-gray-900 ${isOpen ? 'translate-x-0' : 'translate-x-full'}`}>
                 <div className='mb-6 flex items-center justify-between'>
                     <h2 className='text-lg font-semibold text-gray-900 dark:text-white'>Menu</h2>
                     <button

@@ -6,9 +6,9 @@ import ImgAnimation from '../components/ImgAnimation';
 
 const CompanyIntroSection = ({ title, description, stats }) => (
     <div >
-        <div className='grid md:grid-cols-5 items-center content-view gap-20'>
+        <div className='grid md:grid-cols-5 items-center content-view gap-10 sm:gap-12 lg:gap-20'>
 
-            <div className='md:col-span-2 overflow-hidden relative h-150 rounded-2xl'>
+            <div className='md:col-span-2 overflow-hidden relative h-72 sm:h-96 lg:h-150 rounded-2xl'>
               <ImgAnimation/>
             </div>
 
@@ -27,20 +27,15 @@ const CompanyIntroSection = ({ title, description, stats }) => (
                     transition={{delay:1.2,duration:1}}
                     >{description}</motion.p>
                 </div>
-                <div className='grid grid-cols-3 justify-around pt-15 gap-10'>
+                <div className='grid grid-cols-1 sm:grid-cols-3 justify-around pt-10 sm:pt-15 gap-8 sm:gap-4 lg:gap-10'>
                     {stats.map((stat) => (
-                        <motion.div 
-                        initial={{x:500, opacity:0}}
-                        whileInView={{x:0, opacity:1}}
-                        transition={{delay:1.6,duration:1}}
-                                                  
-                        key={stat.label} className={`text-center ${stat.maxWidth}`}>
+                        <div key={stat.label} className={`text-center ${stat.maxWidth}`}>
                             <span className='text-7xl flex font-semibold justify-center'>
                                 <CountUp value={stat.value} />
                                 <Plus className='text-primaryColor' />
                             </span>
                             <h3 className='text-xl mt-4'>{stat.label}</h3>
-                        </motion.div>
+                        </div>
                     ))}
                 </div>
             </div>

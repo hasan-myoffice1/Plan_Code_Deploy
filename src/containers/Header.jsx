@@ -16,8 +16,8 @@ const Header = () => {
     return (
         <>
             <motion.header
-            className='transition-colors sticky top-2 z-50'>
-                <div className='content-view hidden md:flex flex-wrap justify-between items-center mx-auto  bg-day dark:bg-night py-3 rounded-2xl'>
+            className='transition-colors sticky top-0 z-50 px-3 sm:px-4'>
+            <div className='max-w-area w-full hidden md:flex flex-wrap justify-between items-center mx-auto bg-day/95 px-4 lg:px-6 dark:bg-night/95 py-3 rounded-2xl backdrop-blur'>
                     <Logo data={'max-w-60'} />
                     <Nav />
                     <motion.div 
