@@ -10,8 +10,8 @@ const Footer = () => {
         <footer 
         
         className='bg-gray-900 py-20'>
-            <div className="content-view grid lg:grid-cols-5 gap-10 text-gray-400 items-baseline">
-                <div className='md:col-span-2'>
+            <div className="content-view grid lg:grid-cols-5 gap-10 text-gray-400 items-baseline justify-around">
+                <div className='md:col-span-3'>
 
                     <img src={footerLogo} alt="Company logo" className='max-w-50' />
                     <p className='mt-5'>Plan Code Deploy is a professional web development agency delivering modern websites, custom web applications, UI/UX design, and digital solutions for businesses across the USA, UK, and Europe.</p>
@@ -60,17 +60,10 @@ const Footer = () => {
                         ))}
                     </ul>
                 </div>
-                <div>
-                    <h2 className="text-secondColor text-[20px] mb-4">Payment Methods</h2>
-                    <div className='flex gap-3'>
-                        <a href='#' className='w-20 h-10 bg-gray-800 rounded'></a>
-                        <a href='#' className='w-20 h-10 bg-gray-800 rounded'></a>
-                        <a href='#' className='w-20 h-10 bg-gray-800 rounded'></a>
-                    </div>
-                </div>
+                
             </div>
     
-            <p className="max-w-area mx-auto text-center border-t border-gray-700 pt-10 mt-10">© 2026 PlanCodeDeploy. All Rights Reserved.</p>
+            <p className="max-w-area mx-auto px-4 text-center border-t border-gray-700 pt-10 mt-10">© 2026 PlanCodeDeploy. All Rights Reserved.</p>
             
         </footer>
     );

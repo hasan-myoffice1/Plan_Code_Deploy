@@ -13,7 +13,7 @@ const Portfolio = () => {
         extraClass: 'max-w-170',
     };
 
-     const allprojects = { text: "View our all Projects", link: "/projects", class: "border border-primaryColor  hover:bg-primaryColor mt-10 hover:text-white hidden lg:block mx-auto" };
+     const allprojects = { text: "View all Projects", link: "/projects", class: "border border-primaryColor hover:bg-primaryColor mt-10 hover:text-white mx-auto" };
 
     return (
         <section>
@@ -38,18 +38,18 @@ const Portfolio = () => {
                            responsive design, SEO optimization, fast performance, and an intuitive user experience
                            that helps generate more leads and strengthen the client's online presence.
                         </motion.p>
-                        <a href="https://fridayshop.plancodedeploy.com/" className='bg-primaryColor mt-10 text-white hidden lg:block px-7 py-3 transition-all hover:translate-y-1 duration-300 rounded-full w-max' target='blank'>Live Preview</a>
+                        <a href="https://fridayshop.plancodedeploy.com/" className='bg-primaryColor mt-6 sm:mt-10 text-white inline-block px-7 py-3 transition-all hover:translate-y-1 duration-300 rounded-full w-max' target='_blank' rel='noreferrer'>Live Preview</a>
                     </div>
                 </div>
-                <div className='grid md:grid-cols-2 gap-10 mt-40'>
-                    <div className='text-end'>
+                <div className='grid md:grid-cols-2 gap-10 mt-16 sm:mt-24 lg:mt-40'>
+                    <div className='text-left md:text-end'>
                         <motion.h3  initial={{opacity:0, y:100 }} transition={{duration:1, delay:0.5}} whileInView={{opacity:1, y:0}}  className="text-2xl font-medium">Pest control, made simple</motion.h3>
                         <motion.p  
                          initial={{opacity:0, y:100 }} transition={{duration:1, delay:0.8}} whileInView={{opacity:1, y:0}}
                         className="mt-4 leading-7 ">
                            Pest Control Max, A lead-focused pest control website that makes it easy to explore services, request a quote, and reach a local expert any time.
                         </motion.p>
-                        <a href="https://pestcontrolmax.com/" className='bg-primaryColor mt-10 text-white hidden lg:block px-7 py-3 transition-all hover:translate-y-1 duration-300 rounded-full w-max ml-auto' target='blank'>Preview</a>
+                        <a href="https://pestcontrolmax.com/" className='bg-primaryColor mt-6 sm:mt-10 text-white inline-block px-7 py-3 transition-all hover:translate-y-1 duration-300 rounded-full w-max md:ml-auto' target='_blank' rel='noreferrer'>Preview</a>
                     </div>
                     <motion.div 
                        initial={{opacity:0, y:60 }} transition={{duration:1, delay:0.5}} whileInView={{opacity:1, y:0}}
@@ -58,7 +58,9 @@ const Portfolio = () => {
                     </motion.div>
                 </div>
                 
-                <Button data={allprojects}/>
+                <div className='flex justify-center'>
+                    <Button data={allprojects}/>
+                </div>
             </div>
         </section>
     );

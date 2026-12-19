@@ -12,7 +12,7 @@ const taglines = [
 
 const Hero = ({ data, btnData, descText }) => {
     return (
-        <section className='min-h-[calc(100svh-4rem)] py-12 sm:py-16 md:py-20 relative' id='#top'>
+        <section className=' py-12 sm:py-16 md:py-20 relative' id='#top'>
             {/* <div className="content-view grid w-full min-w-0 grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 lg:gap-20 items-center">
 
                 <div className='min-w-0'>
@@ -44,7 +44,7 @@ const Hero = ({ data, btnData, descText }) => {
                 </div>
                      
             </div> */}
-            <div className="content-view flex flex-col items-center  ">
+            <div className="content-view flex flex-col items-center">
                 <div className='text-center'>
                 <motion.div
                     initial={{ x: 500, opacity: 0 }}
@@ -57,7 +57,7 @@ const Hero = ({ data, btnData, descText }) => {
                     initial={{ x: 500, opacity: 0 }}
                     transition={{ delay: 1.4, duration: 1 }}
                     animate={{ x: 0, opacity: 1 }}
-                    className='special-text text-[200px] tracking-widest -my-10'
+                    className='special-text text-[clamp(3.5rem,16vw,12.5rem)] leading-[0.95] tracking-[0.08em] my-2 sm:my-4'
                 >
                     {data.subtitle}
                 </motion.h2>
@@ -65,7 +65,7 @@ const Hero = ({ data, btnData, descText }) => {
                     initial={{ x: 500, opacity: 0 }}
                     transition={{ delay: 1.8, duration: 1 }}
                     animate={{ x: 0, opacity: 1 }}
-                    className='special-text text-[90px] tracking-[20px]'
+                    className='special-text text-[clamp(2.25rem,8vw,5.625rem)] leading-tight tracking-[0.12em] sm:tracking-[0.18em]'
                 >
                     {data.text}
                 </motion.span>

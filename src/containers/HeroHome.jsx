@@ -11,7 +11,7 @@ const HeroHome = ({ data, btnData, descText }) => {
         <section className='min-h-[calc(100svh-4rem)] py-12 sm:py-16 md:py-20 relative' id='#top'>
             
 
-            <div  className="content-view flex  justify-center flex-col gap-7  items-center relative">
+            <div  className="content-view flex justify-center flex-col gap-5 sm:gap-7 items-center relative">
                 <motion.span 
                   initial={{x:500, opacity:0}}
                   transition={{delay:1, duration:1}}

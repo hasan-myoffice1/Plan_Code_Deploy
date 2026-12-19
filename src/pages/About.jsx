@@ -31,7 +31,7 @@ const About = () => {
                     <div>
                         <img src={AboutSection} alt="Plan Code Deploy team" className="h-auto w-full rounded-2xl object-cover" />
                     </div>
-                    <div className="mt-10 rounded-2xl border-l-2 border-primaryColor bg-white px-5 py-6 lg:-ml-45 lg:mt-0 lg:p-15 dark:bg-night">
+                    <div className="mt-0 rounded-2xl border-l-2 border-primaryColor bg-white px-5 py-6 lg:-ml-45 lg:p-15 dark:bg-night">
                         <SuperTitle subtitle="about the company" />
                         <motion.h2 
                          initial={{opacity:0, y:100 }} transition={{duration:1, delay:0.2}} whileInView={{opacity:1, y:0}}

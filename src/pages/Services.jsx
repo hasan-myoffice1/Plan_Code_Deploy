@@ -23,7 +23,7 @@ const Services = () => {
            <Hero data={title} btnData={buttonInfo} descText= {desc} heroImg={HeroServices}/>
            {/* <!-- Services Section --> */}
            <section className='bg-light-section dark:bg-gray-section'>
-              <div className='content-view grid md:grid-cols-2 gap-30'>
+              <div className='content-view grid md:grid-cols-2 gap-10 sm:gap-16 lg:gap-30'>
                  {
                     servicesData.map((service)=> {
                         const Icon = service.icon;
