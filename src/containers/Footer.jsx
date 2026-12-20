@@ -1,5 +1,6 @@
 import React from 'react';
 import footerLogo from '/logo.png';
+import footerBG from '/footer.svg';
 import { Link } from 'react-router';
 import { socialIcons, theCompanyLinks, serviceLinks, otherLinks } from './FooterLinks';
 import { motion } from 'motion/react';
@@ -77,7 +78,7 @@ const Footer = () => {
             <p className="max-w-area mx-auto px-4 text-center border-t border-gray-700 pt-10 mt-10">© 2026 PlanCodeDeploy. All Rights Reserved.</p>
 
            <div className='w-full absolute bottom-0 right-0 -z-1'>
-            <img src="/public/footer.svg" alt=""  className='w-full h-full'/>
+            <img src={footerBG} alt=""  className='w-full h-full'/>
            </div>
             
         </footer>

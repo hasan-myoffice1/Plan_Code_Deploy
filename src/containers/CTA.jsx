@@ -29,7 +29,7 @@ const CTA = () => {
                 <div className="mx-auto max-w-3xl text-center">
                     <motion.h2
                      initial={{opacity:0, y:100 }} transition={{duration:1}} whileInView={{opacity:1, y:0}}
-                    className="block w-full   text-6xl special-text mt-2 [word-spacing:15px] leading-20">
+                    className="block w-full  text-3xl md:text-6xl special-text mt-2 [word-spacing:15px] md:leading-20">
                         Let's Build Something special
                     </motion.h2>
                     <motion.p  initial={{opacity:0, y:100 }} transition={{duration:1, delay:0.4}} whileInView={{opacity:1, y:0}} className="mt-4 leading-relaxed">
