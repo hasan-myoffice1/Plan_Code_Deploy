@@ -6,6 +6,7 @@ import Footer from './../containers/Footer';
 import CTA from '../containers/CTA';
 import Portfolio from './../containers/Portfolio';
 import SectionTitle from '../components/SectionTitle';
+
 import { CircleCheck } from 'lucide-react';
 import {
     aboutSection,
@@ -27,7 +28,7 @@ const WebDevelopment = () => {
 
             <section className='bg-light-section dark:bg-gray-section'>
                 <div className="content-view">
-                    <div  className="max-w-230 m-auto text-center">
+                    <div  className="max-w-230 m-auto text-center flex flex-col items-center">
                         <SectionTitle data={aboutSection}/>
                         <p>{technologyDescription}</p>
                     </div>
@@ -54,7 +55,10 @@ const WebDevelopment = () => {
 
            <section className='bg-white dark:bg-gray-900'>
                 <div className='content-view max-w-230 mx-auto text-center'>
-                    <SectionTitle data={applicationSection}/>
+                    <div className='flex flex-col items-center'>
+                       <SectionTitle data={applicationSection}/>
+                    </div>
+                    
                     <p className='mt-6'>
                         {applicationDescription}
                     </p>
