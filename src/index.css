@@ -24,10 +24,10 @@
   }
 
   section{
-    @apply py-12 sm:py-16 md:py-20;
+    @apply py-12 sm:py-16 md:py-20 overflow-hidden;
   }
   p{@apply text-base sm:text-[18px] dark:text-gray-300; }
-  .content-view { @apply max-w-area w-full px-4 sm:px-6 mx-auto overflow-hidden;}
+  .content-view { @apply max-w-area w-full px-4 sm:px-6 mx-auto;}
 
   .special-text{
       background: radial-gradient(50% 50% at 50% 50%, rgba(237, 237, 237, 0.5) 12.02%, rgba(26, 115, 232, 0.59) 100%);
@@ -37,8 +37,7 @@
       text-fill-color: transparent;
       font-family: "Monoton", sans-serif;
       font-optical-sizing: auto;
-      font-variation-settings:
-          "ROND" 0;
+      font-variation-settings:"ROND" 0;
   }
 }
 
@@ -125,5 +124,6 @@
       transition-duration: 0.01ms;
     }
   }
+
 }
 

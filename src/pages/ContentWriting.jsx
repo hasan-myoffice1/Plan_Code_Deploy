@@ -26,7 +26,7 @@ const ContentWriting = () => {
 
             <section className='bg-light-section dark:bg-gray-section'>
                 <div className='content-view'>
-                    <div className='max-w-230 m-auto text-center'>
+                    <div className='max-w-230 m-auto text-center flex flex-col items-center'>
                         <SectionTitle data={approachSection} />
                         <p>{approachDescription}</p>
                     </div>
@@ -53,7 +53,9 @@ const ContentWriting = () => {
 
             <section className='bg-white dark:bg-gray-900'>
                 <div className='content-view max-w-230 mx-auto text-center'>
-                    <SectionTitle data={servicesSection} />
+                    <div className='flex flex-col items-center'>
+                       <SectionTitle data={servicesSection} />
+                    </div>
                     <p className='mt-6'>{servicesDescription}</p>
                     <div className='mt-12 grid gap-6 text-left md:grid-cols-2'>
                         {contentServices.map((service) => (

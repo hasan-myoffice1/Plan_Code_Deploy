@@ -6,6 +6,7 @@ import CTA from '../containers/CTA';
 import Portfolio from '../containers/Portfolio';
 import SectionTitle from '../components/SectionTitle';
 import { CircleCheck } from 'lucide-react';
+import { motion } from 'motion/react';
 import {
     approachDescription,
     approachSection,
@@ -26,7 +27,7 @@ const SEO = () => {
 
             <section className='bg-light-section dark:bg-gray-section'>
                 <div className='content-view'>
-                    <div className='max-w-230 m-auto text-center'>
+                    <div className='max-w-230 m-auto text-center flex flex-col items-center'>
                         <SectionTitle data={approachSection} />
                         <p>{approachDescription}</p>
                     </div>
@@ -53,16 +54,23 @@ const SEO = () => {
 
             <section className='bg-white dark:bg-gray-900'>
                 <div className='content-view max-w-230 mx-auto text-center'>
-                    <SectionTitle data={servicesSection} />
+                    <div className='flex flex-col items-center'>
+                        <SectionTitle data={servicesSection} />
+                    </div>
                     <p className='mt-6'>{servicesDescription}</p>
-                    <div className='mt-12 grid gap-6 text-left md:grid-cols-2'>
-                        {seoServices.map((service) => (
-                            <div
+                    <div className='mt-12 grid gap-10 text-left md:grid-cols-2'>
+                        {seoServices.map((service, index) => (
+                            <motion.div
                                 key={service.number}
-                                className='rounded-xl border border-gray-200 bg-light-section p-6 dark:border-gray-700 dark:bg-gray-section'
+                                initial={{ opacity: 0, y: 40 }}
+                                whileInView={{ opacity: 1, y: 0 }}
+                                viewport={{ once: true, amount: 0.2 }}
+                                transition={{ duration: 0.6, delay: index * 0.12 }}
+                                whileHover={{ y: -8 }}
+                                className='rounded-xl border border-gray-200 bg-light-section p-6 transition-shadow duration-300 hover:shadow-xl dark:border-gray-700 dark:bg-gray-section'
                             >
                                 <span className='text-4xl font-semibold text-primaryColor'>
-                                    {service.number}
+                                    {service.number} 
                                 </span>
                                 <h3 className='mt-4 text-xl font-bold'>{service.title}</h3>
                                 <p className='mt-3'>{service.description}</p>
@@ -74,7 +82,7 @@ const SEO = () => {
                                         </li>
                                     ))}
                                 </ul>
-                            </div>
+                            </motion.div>
                         ))}
                     </div>
                 </div>
